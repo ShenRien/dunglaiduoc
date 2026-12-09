@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Posts on Đứng lại được</title>
+    <title>Các Bài Viết on Đứng lại được</title>
     <link>http://localhost:1313/posts/</link>
-    <description>Recent content in Posts on Đứng lại được</description>
+    <description>Recent content in Các Bài Viết on Đứng lại được</description>
     <generator>Hugo</generator>
     <language>vi-VN</language>
     <lastBuildDate>Wed, 09 Dec 2026 16:48:45 +0700</lastBuildDate>
