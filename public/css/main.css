@@ -61,7 +61,6 @@ a {
     color: #000;
     border-radius: .5rem .5rem 0 0;
     padding: .3rem 1rem 0 1rem;
-    background: #FFEB90;
     background: #FFEB97;
     background: linear-gradient(
                 90deg,
@@ -76,12 +75,17 @@ a {
     box-shadow: rgba(0, 0, 0, 0.19) 0px 10px 20px,
                 rgba(0, 0, 0, 0.23) 0px 6px 6px;
     border-radius: 0 .3rem .6rem .6rem;
+
+}
+
+.post-item-content p {
+    max-lines: 5;
+    overflow: hidden;
 }
 
 .favicon-title {
     display: flex;
     flex-direction: row;
-    justify-content: center;
 }
 
 @media (max-width: 600px) {

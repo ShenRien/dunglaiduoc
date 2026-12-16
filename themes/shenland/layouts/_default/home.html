@@ -1,23 +1,41 @@
 {{ define "main" }}
+
 <div class="index-main">
   {{ .Content }}
 </div>
+
 <div id="post-item">
+
 {{ range site.RegularPages }}
+
 <h2
 class="post-item-title"
 >
+
 <a
 href="{{ .RelPermalink }}"
 >
+
 {{ .LinkTitle }}
+
 </a>
+
 </h2>
+
 <div
 class="post-item-content"
 >
+
+<!--
 {{ .Summary | plainify }}
+Để lại dòng này khi đang tìm cách làm cho phần tóm tắt có thể xuống dòng được
+-->
+{{ .Content }}
+
 </div>
+
 {{ end }}
+
 </div>
+
 {{ end }}
