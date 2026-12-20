@@ -15,8 +15,8 @@ Liệu hướng có gợi được một chút nào đó âm thanh trong tâm th
 > Không có ai sống kỷ luật, đức tính tốt và thành thật lại sở hữu một cơ thể và ý chí không khỏe mạnh cả.
 
 Câu hỏi của mình là, liệu cơ thể không tập trung vào sinh dưỡng sức khỏe vật chất thì có dồn năng lượng đó vào tinh thần hay không? Hay có cần một cách chuyển hóa nào đó hay không?
-Mình phải là người chịu trách nhiệm gắn bỏs với những thứ mà mình đã khởi đầu.
-> Mình phải thắp nến, chạy nến và thu thập đủ 2000 nến như mình đã nói. Dù là những người mà mình đã nói đó có thể sẽ không bao giờ gặp mặt.
+Mình phải là người chịu trách nhiệm gắn bó với những thứ mà mình đã khởi đầu.
+> Mình phải thắp nến, chạy nến và thu thập đủ 2000 nến như mình đã nói. Dù là những người mà mình đã nói đó có thể  không gặp (hoặc biết).
 
 Cuộc gặp mặt là một cuộc kết nối, không cần thiết phải là cuộc gặp mặt như thông lệ. Trái đất đang có rất nhiều người, để mà gặp được những người mình muốn gặp ở những nơi nào đó thật xa sẽ cần phải có rất nhiều biến chuyển mà cuộc sống sắp xếp. Và liệu mình có thể giữ vững được tinh thần vô ngã khi tâm thức chưa đủ mạnh mà đi gặp người ta hay không (như Kao)?
 
