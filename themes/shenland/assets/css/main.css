@@ -151,3 +151,25 @@ a {
     border-radius: 1rem;
     padding: 1rem;
 }
+
+highlight pre {
+    border-radius: 0.3rem;
+}
+
+code {
+    padding: 0.3rem;
+}
+
+code span {
+    padding-left: 0.3rem;
+}
+
+blockquote {
+    margin-left: 1rem;
+    padding-left: 1rem;
+    background-color: sandybrown;
+    border-radius: 0.3rem;
+    width: 0;
+    display: inline-block;
+    margin-bottom: 0rem;
+}

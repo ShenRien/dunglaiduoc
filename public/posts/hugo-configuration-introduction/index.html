@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html
+    lang="vi-VN"
+    dir="ltr">
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+  <meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Hugo Configuration Introduction | Đứng lại được</title>
+
+    <link rel="stylesheet" href="/css/main.css">
+
+
+      <script src="/js/main.js"></script>
+
+<script> window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); }; </script> <script defer src="/_vercel/insights/script.js"></script>
+
+</head>
+<body style="
+    background-image: url('/background.png');
+    background-size: auto 120%;
+    background-color: #808080;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-position: center;
+    ">
+  <header>
+    <div class="favicon-title" >
+    <img src="/favicon.ico" width="150px" height="150px" />
+    <div id="site-title" class="content-center">
+        <h1 id="site-titleh1">Đứng lại được</h1>
+    </div>
+</div>
+
+  <nav>
+    <ul id="nav-menu">
+    <li id="nav-menu-item">
+      <a href="/">Home</a>
+    </li>
+    <li id="nav-menu-item">
+      <a aria-current="true" class="ancestor" href="/posts/">Posts</a>
+    </li>
+    <li id="nav-menu-item">
+      <a href="/tags/">Tags</a>
+    </li>
+    </ul>
+  </nav>
+
+
+  </header>
+  <main>
+    
+<div id="single">
+  <h1>Tiêu đề: Hugo Configuration Introduction</h1>
+<div id="single-content">
+  
+  
+  <time datetime="2026-12-22T06:11:08&#43;07:00">December 22, 2026</time>
+
+  <p>Cấu hình dự án để sử dụng các tệp, các thư mục và các biến hệ thống.</p>
+<h3 id="các-cài-đặt-chung-và-danh-mục">Các cài đặt chung và danh mục</h3>
+<p>Mỗi một khóa cấp cao nhất trong cấu hình của dự án đều là một thiết lập chung hoặc một danh mục cấu hình.</p>
+<p>Một thiết lập chung là một giá trị đơn. Một danh mục cấu hình là tập hợp các thiết lập có liên quan với nhau và được lồng bên trong đó.</p>
+<blockquote>
+<p>Hugo.toml</p>
+</blockquote>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-toml" data-lang="toml"><span style="display:flex;"><span><span style="color:#a6e22e">baseURL</span> = <span style="color:#e6db74">&#39;https://example.org/&#39;</span>
+</span></span><span style="display:flex;"><span><span style="color:#a6e22e">locale</span> = <span style="color:#e6db74">&#39;en-US&#39;</span>
+</span></span><span style="display:flex;"><span><span style="color:#a6e22e">title</span> = <span style="color:#e6db74">&#39;ABC Widgets, Inc.&#39;</span>
+</span></span><span style="display:flex;"><span>[<span style="color:#a6e22e">imaging</span>]
+</span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">resampleFilter</span> = <span style="color:#e6db74">&#39;lanczos&#39;</span>
+</span></span><span style="display:flex;"><span>[<span style="color:#a6e22e">params</span>]
+</span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">subtitle</span> = <span style="color:#e6db74">&#39;The Best Widgets on Earth&#39;</span>
+</span></span></code></pre></div><p>Ở ví dụ trên, <strong><!-- raw HTML omitted -->baseURL<!-- raw HTML omitted --></strong>, <strong><!-- raw HTML omitted -->locale<!-- raw HTML omitted --></strong>, và <strong><!-- raw HTML omitted -->title<!-- raw HTML omitted --></strong> là các cấu hình chung, trong khi <strong><!-- raw HTML omitted -->imaging<!-- raw HTML omitted --></strong> và <strong><!-- raw HTML omitted -->params<!-- raw HTML omitted --></strong> là các danh mục cấu hình.</p>
+<h3 id="các-thiết-lập-mặc-định-hữu-ích">Các thiết lập mặc định hữu ích</h3>
+<p>Hugo cung cấp rất nhiều các thiết lập cấu hình, nhưng thường thì các thiết lập mặc định đã đủ dùng. Một dự án mới điển hình chỉ cần định rõ các thiết lập sau:</p>
+<blockquote>
+<p>hugo.toml</p>
+</blockquote>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-toml" data-lang="toml"><span style="display:flex;"><span><span style="color:#a6e22e">baseURL</span> = <span style="color:#e6db74">&#39;https://example.org/&#39;</span>
+</span></span><span style="display:flex;"><span><span style="color:#a6e22e">locale</span> = <span style="color:#e6db74">&#39;en-US&#39;</span>
+</span></span><span style="display:flex;"><span><span style="color:#a6e22e">title</span> = <span style="color:#e6db74">&#39;ABC Widgets, Inc.&#39;</span>
+</span></span></code></pre></div><p>Chỉ nên định nghĩa các thiết lập nếu có khác biệt so với các thiết lập mặc định. Một tệp cấu hình nhỏ gọn hơn sẽ dễ đọc, dễ hiểu và dễ gỡ lỗi hơn. Hãy giữ cho cấu hình của bạn thật súc tích.</p>
+<p><a href="https://github.com/gohugoio/hugo/releases/tag/v0.167.0">Cập nhật mới trong v0.167.0</a></p>
+<p>Việc cấu hình dự án là tùy chọn. Nếu không có tệp hoặc thư mục cấu hình, Hugo sẽ sử dụng các giá trị mặc định cho mọi thiết lập. Chẳng hạn, bạn có thể xây dựng một dự án chỉ bao gồm một tệp mẫu <code>layouts/all.html</code>.</p>
+
+  
+
+</div></div>
+
+  </main>
+  <footer>
+    <p style="color: #fff; margin: .5rem;">© 2026. Mọi quyền được bảo lưu.</p>
+
+  </footer>
+</body>
+</html>
