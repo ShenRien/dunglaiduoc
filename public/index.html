@@ -80,7 +80,8 @@ class="post-item-content"
 >
 
 
-<p>Cấu hình dự án để sử dụng các tệp, các thư mục và các biến hệ thống.</p>
+<h1 id="hugo-configuration--introduction">Hugo Configuration -Introduction</h1>
+<h2 id="cấu-hình-dự-án-để-sử-dụng-các-tệp-các-thư-mục-và-các-biến-hệ-thống">Cấu hình dự án để sử dụng các tệp, các thư mục và các biến hệ thống.</h2>
 <h3 id="các-cài-đặt-chung-và-danh-mục">Các cài đặt chung và danh mục</h3>
 <p>Mỗi một khóa cấp cao nhất trong cấu hình của dự án đều là một thiết lập chung hoặc một danh mục cấu hình.</p>
 <p>Một thiết lập chung là một giá trị đơn. Một danh mục cấu hình là tập hợp các thiết lập có liên quan với nhau và được lồng bên trong đó.</p>
@@ -106,6 +107,41 @@ class="post-item-content"
 </span></span></code></pre></div><p>Chỉ nên định nghĩa các thiết lập nếu có khác biệt so với các thiết lập mặc định. Một tệp cấu hình nhỏ gọn hơn sẽ dễ đọc, dễ hiểu và dễ gỡ lỗi hơn. Hãy giữ cho cấu hình của bạn thật súc tích.</p>
 <p><a href="https://github.com/gohugoio/hugo/releases/tag/v0.167.0">Cập nhật mới trong v0.167.0</a></p>
 <p>Việc cấu hình dự án là tùy chọn. Nếu không có tệp hoặc thư mục cấu hình, Hugo sẽ sử dụng các giá trị mặc định cho mọi thiết lập. Chẳng hạn, bạn có thể xây dựng một dự án chỉ bao gồm một tệp mẫu <code>layouts/all.html</code>.</p>
+<h3 id="tệp-cấu-hình">Tệp cấu hình</h3>
+<p>Tạo một tệp cấu hình dự án tại mục gốc của thư mục dự án, đặt tên là <code>hugo.toml</code>, <code>hugo.yaml</code>, hoặc <code>hugo.json</code> , theo đúng thú tự ưu tiên đó <code>(toml &gt; yaml &gt; json)</code>.</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>my-project/
+</span></span><span style="display:flex;"><span>└── hugo.toml
+</span></span></code></pre></div><p>Ví dụ, Cấu hình này chỉ định ba thiếp lập chung và hai tham số tùy chỉnh:</p>
+<blockquote>
+<p>hugo.toml</p>
+</blockquote>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-toml" data-lang="toml"><span style="display:flex;"><span><span style="color:#a6e22e">baseURL</span> = <span style="color:#e6db74">&#39;https://example.org/&#39;</span>
+</span></span><span style="display:flex;"><span><span style="color:#a6e22e">locale</span> = <span style="color:#e6db74">&#39;en-US&#39;</span>
+</span></span><span style="display:flex;"><span><span style="color:#a6e22e">title</span> = <span style="color:#e6db74">&#39;ABC Widgets, Inc.&#39;</span>
+</span></span><span style="display:flex;"><span>[<span style="color:#a6e22e">params</span>]
+</span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">subtitle</span> = <span style="color:#e6db74">&#39;The Best Widgets on Earth&#39;</span>
+</span></span><span style="display:flex;"><span>    [<span style="color:#a6e22e">params</span>.<span style="color:#a6e22e">contact</span>]
+</span></span><span style="display:flex;"><span>        <span style="color:#a6e22e">email</span> = <span style="color:#e6db74">&#39;info@example.org&#39;</span>
+</span></span><span style="display:flex;"><span>        <span style="color:#a6e22e">phone</span> = <span style="color:#e6db74">&#39;+1 202-555-1212&#39;</span>
+</span></span></code></pre></div><p>Để sử dụng một tệp cấu hình khác khi đang build dự án, dùng cờ <code>--config</code>:</p>
+<pre tabindex="0"><code>hugo build --config other.toml
+</code></pre><p>Để gộp hai hay nhiều file cấu hình lại với nhau, liệt kê chúng và ngăn tách bằng dấu phẩy. Hugo tải các tệp từ trái sang phải, và bỏ qua bất kỳ tệp nào không tồn tại và không đưa ra thông báo lỗi.</p>
+<pre tabindex="0"><code>hugo build --config a.toml,b.yaml,c.json
+</code></pre><p>Mỗi tệp sẽ ghi đè đệ quy lên các khóa bị trùng với các khóa của các tệp trước đó. Trong trường hợp có khóa bị xung đột, giá trị từ tệp được liệt kê sau cùng sẽ được ưu tiên áp dụng.</p>
+<p>Xem thêm các thông số kỹ thuật của mỗi định dạng tệp: <a href="https://toml.io/en/latest">TOML</a>, <a href="https://yaml.org/spec/">YAML</a>, và <a href="https://datatracker.ietf.org/doc/html/rfc7159">JSON</a>.</p>
+<h3 id="thư-mục-cấu-hình">Thư mục Cấu hình</h3>
+<p>Thay vì một tệp cấu hình cho dự án, chia cấu hình của bạn ra theo biến môi trường, cấu hình danh mục, và ngôn ngữ. Hugo tải thư mục <strong>_default</strong> trước tiên, sau đó đến thư mục biến môi trường hiện tại, và nếu có một khóa đột, giá trị của khóa trong thư mục biến môi trường đặc thù sẽ được ưu tiên. Ví dụ:</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>my-project/
+</span></span><span style="display:flex;"><span>└── config/
+</span></span><span style="display:flex;"><span>    ├── _default/
+</span></span><span style="display:flex;"><span>    │   ├── hugo.toml
+</span></span><span style="display:flex;"><span>    │   ├── menus.en.toml
+</span></span><span style="display:flex;"><span>    │   ├── menus.de.toml
+</span></span><span style="display:flex;"><span>    │   └── params.toml
+</span></span><span style="display:flex;"><span>    └── production/
+</span></span><span style="display:flex;"><span>        └── params.toml
+</span></span></code></pre></div><p>Nếu trong dự án của bạn cũng có một tệp cấu hình tại gốc của thư mục dự án, Hugo tải tệp đó trước, và nếu có một khóa xung đột, giá trị từ thư mục cấu hình được ưu tiên.</p>
+<p>Các danh mục cấu hình là <a href="https://gohugo.io/configuration/http-cache/"><code>HTTPCache</code></a>, <a href="https://gohugo.io/configuration/build/"><code>build</code></a>, <a href="https://gohugo.io/configuration/caches/"><code>caches</code></a>, <a href="https://gohugo.io/configuration/cascade/"><code>cascade</code></a>, <a href="https://gohugo.io/configuration/content-types/"><code>contentTypes</code></a>, <a href="https://gohugo.io/configuration/deployment/"><code>deployment</code></a>, <a href="https://gohugo.io/configuration/front-matter/"><code>frontmatter</code></a>, <a href="https://gohugo.io/configuration/imaging/"><code>imaging</code></a>, <a href="https://gohugo.io/configuration/languages/"><code>languages</code></a>, <a href="https://gohugo.io/configuration/markup/"><code>markup</code></a>, <a href="https://gohugo.io/configuration/media-types/"><code>mediaTypes</code></a>, <a href="https://gohugo.io/configuration/menus/"><code>menus</code></a>, <a href="https://gohugo.io/configuration/minify/"><code>minify</code></a>, <a href="https://gohugo.io/configuration/module/"><code>module</code></a>, <a href="https://gohugo.io/configuration/output-formats/"><code>outputFormats</code></a>, <a href="https://gohugo.io/configuration/outputs/"><code>outputs</code></a>, <a href="https://gohugo.io/configuration/page/"><code>page</code></a>, <a href="https://gohugo.io/configuration/pagination/"><code>pagination</code></a>, <a href="https://gohugo.io/configuration/params/"><code>params</code></a>, <a href="https://gohugo.io/configuration/permalinks/"><code>permalinks</code></a>, <a href="https://gohugo.io/configuration/privacy/"><code>privacy</code></a>, <a href="https://gohugo.io/configuration/related-content/"><code>related</code></a>, <a href="https://gohugo.io/configuration/roles/"><code>roles</code></a>, <a href="https://gohugo.io/configuration/search/"><code>search</code></a>, <a href="https://gohugo.io/configuration/security/"><code>security</code></a>, <a href="https://gohugo.io/configuration/segments/"><code>segments</code></a>, <a href="https://gohugo.io/configuration/server/"><code>server</code></a>, <a href="https://gohugo.io/configuration/services/"><code>services</code></a>, <a href="https://gohugo.io/configuration/sitemap/"><code>sitemap</code></a>, <a href="https://gohugo.io/configuration/taxonomies/"><code>taxonomies</code></a>, <a href="https://gohugo.io/configuration/ugly-urls/"><code>uglyURLs</code></a>, và <a href="https://gohugo.io/configuration/versions/"><code>versions</code></a>.</p>
 
 
 </div>

@@ -146,14 +146,17 @@ a {
 #single-content {
     backdrop-filter: blur(.5rem);
     -webkit-backdrop-filter: blur(.5rem);
-    color: white;
+    background-color: #ffffff90;
+    color: black;
     border: #ffffff50 .1rem solid;
     border-radius: 1rem;
     padding: 1rem;
 }
 
-highlight pre {
+pre {
     border-radius: 0.3rem;
+    background-color: ghostwhite !important;
+    color: black !important;
 }
 
 code {
