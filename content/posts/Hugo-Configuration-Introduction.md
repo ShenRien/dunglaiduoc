@@ -107,3 +107,61 @@ my-project/
 Nếu trong dự án của bạn cũng có một tệp cấu hình tại gốc của thư mục dự án, Hugo tải tệp đó trước, và nếu có một khóa xung đột, giá trị từ thư mục cấu hình được ưu tiên.
 
 Các danh mục cấu hình là [`HTTPCache`](https://gohugo.io/configuration/http-cache/), [`build`](https://gohugo.io/configuration/build/), [`caches`](https://gohugo.io/configuration/caches/), [`cascade`](https://gohugo.io/configuration/cascade/), [`contentTypes`](https://gohugo.io/configuration/content-types/), [`deployment`](https://gohugo.io/configuration/deployment/), [`frontmatter`](https://gohugo.io/configuration/front-matter/), [`imaging`](https://gohugo.io/configuration/imaging/), [`languages`](https://gohugo.io/configuration/languages/), [`markup`](https://gohugo.io/configuration/markup/), [`mediaTypes`](https://gohugo.io/configuration/media-types/), [`menus`](https://gohugo.io/configuration/menus/), [`minify`](https://gohugo.io/configuration/minify/), [`module`](https://gohugo.io/configuration/module/), [`outputFormats`](https://gohugo.io/configuration/output-formats/), [`outputs`](https://gohugo.io/configuration/outputs/), [`page`](https://gohugo.io/configuration/page/), [`pagination`](https://gohugo.io/configuration/pagination/), [`params`](https://gohugo.io/configuration/params/), [`permalinks`](https://gohugo.io/configuration/permalinks/), [`privacy`](https://gohugo.io/configuration/privacy/), [`related`](https://gohugo.io/configuration/related-content/), [`roles`](https://gohugo.io/configuration/roles/), [`search`](https://gohugo.io/configuration/search/), [`security`](https://gohugo.io/configuration/security/), [`segments`](https://gohugo.io/configuration/segments/), [`server`](https://gohugo.io/configuration/server/), [`services`](https://gohugo.io/configuration/services/), [`sitemap`](https://gohugo.io/configuration/sitemap/), [`taxonomies`](https://gohugo.io/configuration/taxonomies/), [`uglyURLs`](https://gohugo.io/configuration/ugly-urls/), và [`versions`](https://gohugo.io/configuration/versions/).
+
+### Bỏ qua hoặc thêm một danh mục
+
+[Cập nhật mới trong v0.162.0](https://github.com/gohugoio/hugo/releases/tag/v0.162.0)
+
+Khi chia cấu hình theo cấu hình danh mục, bạn có thể bỏ qua hoặc thêm tên danh mục trong tệp thành phần. Ví dụ, các khai báo sau là tương đương nhau:
+
+> config/_default/hugo.toml
+
+```
+[params]
+    foo = 'bar'
+```
+
+> config/_default/params.toml
+
+```
+foo = 'bar'
+```
+
+
+
+Điều này cũng được áp dụng với các khóa có các giá trị là các bản đồ lát cắt, chẳng hạn như `menus`. Ví dụ, các khai báo sau là tương đương nhau:
+
+> config/_default/menus.toml
+
+```
+[[main]]
+    name = 'Home'
+    pageRef = '/'
+    weight = 10
+```
+
+> config/_default/menus.toml
+
+```
+[menus]
+    [[menus.main]]
+        name = 'Home'
+        pageRef = '/'
+        weight = 10
+```
+
+Với các khóa kiểu lát cắt thuần như `cascade` và `permalinks`, luôn thêm tên danh mục. Ví dụ:
+
+> config/_default/cascade.toml
+
+```
+[[cascade]]
+    [cascade.params]
+        color = 'red'
+    [cascade.target]
+        parh = '/articles/**'
+```
+
+> Note:
+>
+> Hugo chỉ giải mã danh mục khi nó là khóa duy nhất trong tệp và khớp với tên cơ sở của tệp.
