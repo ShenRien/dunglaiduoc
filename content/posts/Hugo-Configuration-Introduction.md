@@ -1,7 +1,7 @@
 +++
 title = 'Hugo Configuration Introduction'
 date = 2026-12-22T06:11:08+07:00
-draft = true
+draft = false
 +++
 
 ## Cấu hình dự án để sử dụng các tệp, các thư mục và các biến hệ thống.

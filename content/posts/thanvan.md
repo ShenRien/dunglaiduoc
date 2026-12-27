@@ -1,7 +1,7 @@
 +++
 title = 'Thanvan'
 date = 2026-10-30T06:03:17+07:00
-draft = true
+draft = false
 +++
 
 Lại là một ngày trống rỗng (sẽ) vì không giữ được độ tinh khiết bên trong mình. Không giữ nguyên được để có thể chuyển hóa nó. Đẩy đi hoặc dùng những yếu tố bên ngoài giảm thiểu nó là một sự thụt lùi nghiêm túc của tâm trí.

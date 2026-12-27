@@ -1,7 +1,7 @@
 +++
 title = 'Vitridungdan'
 date = 2026-11-23T18:44:10+07:00
-draft = true
+draft = false
 +++
 
 Như vậy là trong lúc người ta viết được ra cả một hệ thống về liquid glass css của Apple, và cái blog đó chỉ có duy nhất hai bài viết trong 10 năm. Thì mình ngồi đây và suy nghĩ tại sao mình nên viết tiếp bài gì đó cho blog của mình có thêm nhiều bài viết hơn. Hay chỉ đơn giản là giải tỏa mọi căng thẳng đang dồn nén trong đầu óc hiện tại.

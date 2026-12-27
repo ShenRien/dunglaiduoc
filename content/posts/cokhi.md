@@ -1,7 +1,7 @@
 +++
 title = 'Có khi'
 date = 2026-10-26T06:02:57+07:00
-draft = true
+draft = false
 +++
 
 Codium là một cỗ máy so với terminal, nhưng thiết lập SWAY ban đầu lại chưa đủ cho phép gõ tiếng Việt được. Trình soạn thảo văn bản có thể đáp ứng cho tiêu chí đó, là Emacs.

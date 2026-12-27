@@ -1,7 +1,7 @@
 +++
 title = 'Khonggianrieng'
 date = 2026-11-20T19:16:16+07:00
-draft = true
+draft = false
 +++
 
 Mình phải tự trả lời với chính mình về mọi mong muốn và mọi câu hỏi. Câu hỏi đầu tiên là, mình liệu có thể ở yên một mình sau ngày làm việc và chọn một việc gì đó đơn giản để làm hay không. Ghi ra những ghi nhớ, cho đến khi nhớ quy về một mối.

@@ -1,7 +1,7 @@
 +++
 title = 'Yes, but'
 date = 2026-11-15T05:48:16+07:00
-draft = true
+draft = false
 +++
 
 > - "Do you believe in God?"
