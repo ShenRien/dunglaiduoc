@@ -157,22 +157,20 @@ pre {
     border-radius: 0.3rem;
     background-color: ghostwhite !important;
     color: black !important;
+    padding: .5rem;
+    padding-left: 1rem;
 }
 
-code {
-    padding: 0.3rem;
-}
 
-code span {
-    padding-left: 0.3rem;
-}
+
 
 blockquote {
     margin-left: 1rem;
-    padding-left: 1rem;
-    background-color: sandybrown;
-    border-radius: 0.3rem;
-    width: 0;
-    display: inline-block;
+    padding-left: .5rem;
+    background-color: #F4A46050;
+    color: #333;
+    border-radius: 0.2rem;
+    width: auto;
+    display: block;
     margin-bottom: 0rem;
 }

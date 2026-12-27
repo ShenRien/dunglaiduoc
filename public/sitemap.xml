@@ -2,53 +2,53 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://localhost:44769/posts/hugo-configuration-introduction/</loc>
+    <loc>http://localhost:1313/posts/hugo-configuration-introduction/</loc>
     <lastmod>2026-12-22T06:11:08+07:00</lastmod>
   </url><url>
-    <loc>http://localhost:44769/posts/header-glass/</loc>
+    <loc>http://localhost:1313/posts/header-glass/</loc>
     <lastmod>2026-12-18T20:01:33+07:00</lastmod>
   </url><url>
-    <loc>http://localhost:44769/posts/biet/</loc>
+    <loc>http://localhost:1313/posts/biet/</loc>
     <lastmod>2026-12-09T16:48:45+07:00</lastmod>
   </url><url>
-    <loc>http://localhost:44769/posts/vitridungdan/</loc>
+    <loc>http://localhost:1313/posts/vitridungdan/</loc>
     <lastmod>2026-11-23T18:44:10+07:00</lastmod>
   </url><url>
-    <loc>http://localhost:44769/posts/khonggianrieng/</loc>
+    <loc>http://localhost:1313/posts/khonggianrieng/</loc>
     <lastmod>2026-11-20T19:16:16+07:00</lastmod>
   </url><url>
-    <loc>http://localhost:44769/posts/yesbut/</loc>
+    <loc>http://localhost:1313/posts/yesbut/</loc>
     <lastmod>2026-11-15T05:48:16+07:00</lastmod>
   </url><url>
-    <loc>http://localhost:44769/posts/viettrenzed/</loc>
+    <loc>http://localhost:1313/posts/viettrenzed/</loc>
     <lastmod>2026-11-03T05:35:41+07:00</lastmod>
   </url><url>
-    <loc>http://localhost:44769/posts/thanvan/</loc>
+    <loc>http://localhost:1313/posts/thanvan/</loc>
     <lastmod>2026-10-30T06:03:17+07:00</lastmod>
   </url><url>
-    <loc>http://localhost:44769/tusixmode/hayla/</loc>
+    <loc>http://localhost:1313/tusixmode/hayla/</loc>
     <lastmod>2026-10-29T06:32:54+07:00</lastmod>
   </url><url>
-    <loc>http://localhost:44769/tusixmode/</loc>
+    <loc>http://localhost:1313/tusixmode/</loc>
     <lastmod>2026-10-29T06:32:54+07:00</lastmod>
   </url><url>
-    <loc>http://localhost:44769/posts/tapviet/</loc>
+    <loc>http://localhost:1313/posts/tapviet/</loc>
     <lastmod>2026-10-29T06:19:06+07:00</lastmod>
   </url><url>
-    <loc>http://localhost:44769/posts/cokhi/</loc>
+    <loc>http://localhost:1313/posts/cokhi/</loc>
     <lastmod>2026-10-26T06:02:57+07:00</lastmod>
   </url><url>
-    <loc>http://localhost:44769/posts/amthanh/</loc>
+    <loc>http://localhost:1313/posts/amthanh/</loc>
     <lastmod>2026-10-23T05:39:24+07:00</lastmod>
   </url><url>
-    <loc>http://localhost:44769/posts/</loc>
+    <loc>http://localhost:1313/posts/</loc>
     <lastmod>2023-01-01T08:30:00-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:44769/</loc>
+    <loc>http://localhost:1313/</loc>
     <lastmod>2023-01-01T08:00:00-07:00</lastmod>
   </url><url>
-    <loc>http://localhost:44769/categories/</loc>
+    <loc>http://localhost:1313/categories/</loc>
   </url><url>
-    <loc>http://localhost:44769/tags/</loc>
+    <loc>http://localhost:1313/tags/</loc>
   </url>
 </urlset>

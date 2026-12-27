@@ -4,7 +4,7 @@ date = 2026-11-03T05:35:41+07:00
 draft = true
 +++
 
-Vậy thì thử viết trên Zed trước khi nghĩ rằng có một điều gì đó hợp lý hơn để viết bằng. Dù sao thì những thứ đơn giản tiện dụng vẫn giúp tâm thần tập trung hơn vào những điều cần thiết chứ không phải những ham mê nhỏ nhặt xung quanh. thứ mà một con người hoàn toàn cần phải có là sự tĩnh lặng.
+Vậy thì thử viết trên Zed trước khi nghĩ rằng có một điều gì đó hợp lý hơn để viết bằng. Dù sao thì những thứ đơn giản tiện dụng vẫn giúp tâm thần tập trung hơn vào những điều cần thiết chứ không phải những ham mê nhỏ nhặt xung quanh. Thứ mà con người cần phải có là sự tĩnh lặng.
 
 Có đoạn này hay.
 
@@ -19,4 +19,4 @@ Có những ngày luôn cảm thấy sẽ là một ngày đầy thương đau v
 
 Có nợ ai bất kỳ điều gì, thì phải trả.
 
-Hãy luôn tôn trọng chính quyền, vì chính quyền nào cũng được thiết lập bởi Thiên Chúa.
+Hãy luôn tôn trọng chính quyền, vì chính quyền nào cũng được thiết lập bởi Chúa.

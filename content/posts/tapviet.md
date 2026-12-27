@@ -8,17 +8,17 @@ Hôm nay nình thức hơi trễ rồi. Thật sự mà nói thì mình mong là
 
 ### Chỉnh chu
 
-Cần có một (*hoặc các*) bài viết chỉnh chu hơn và có nhiều thứ để nói hơn, vậy thì thay vì làm nhạc, thứ mà đã do mình không trụ vững nổi với lối sống clean.
+Cần có một (*hoặc các*) bài viết chỉnh chu hơn và có nhiều thứ để nói hơn, vậy thì thay vì làm nhạc, thứ mà đã do mình không trụ vững nổi với lối sống clean (thay vì làm nhạc).
 
 Mục tiêu hiện tại tiếp theo là làm cho tâm trí trở lại trạng thái có định hướng qua việc clean toàn bộ mọi thứ tật xấu mà mình cần phải bỏ.
 
-Để không cần phải thậm chí lười suy nghĩ và tham lam thức. Rồi để cho Tâm trang được trở lại bình thường
+Để không cần phải thậm chí lười suy nghĩ và tham lam thức. Rồi để cho Tâm trạng được trở lại bình thường
 
 ---
 
 Điều gì sẽ khiến mình có thể làm mỗi buổi tối sau khi đi làm về.
 
-Làm nhạc? mình không muốn năng lượng không tốt truyền vào những lời lẽ mình viết.
+Làm nhạc? Mình không muốn năng lượng không tốt truyền vào những lời lẽ mình viết.
 
 Viết gì đó? Không phải lúc nào mình cũng viết được, và không phải lúc nào cũng nhất thiết phải viết buổi chiều và tối.
 

@@ -8,6 +8,8 @@ Như vậy là trong lúc người ta viết được ra cả một hệ thống
 
 #### Buổi chiều tối của hôm sau đó
 
-Mình nhận ra là ngoài viết trên Zed ra mình chẳng có IDE nào để viết mà mình nghĩ tới cả. Cũng giống như vậy, cũng cũng chẳng còn thế giới nào có thể đắm chìm vào buổi chiều nay hơn là những gì mình viết trên blog của mình cả.
+Mình nhận ra là ngoài viết trên Zed ra mình chẳng có IDE nào để viết mà mình nghĩ tới cả. Cũng giống như vậy, cũng chẳng còn thế giới nào có thể đắm chìm vào buổi chiều nay hơn là những gì mình viết trên blog của mình cả.
 
-Đọc ở đâu đó là. Cuối ngày, bạn là tập hợp tất cả những thói quen trong một ngày của bạn, và những người mà bạn nghĩ tới nhiều nhất. Và mình nghĩ tới những người thật gần, cũng như những người thật xaaa.
+Đọc ở đâu đó là. Cuối ngày, bạn là tập hợp tất cả những thói quen trong một ngày của bạn, và những người mà bạn nghĩ tới nhiều nhất.
+
+Và mình nghĩ tới những người thật gần cũng như những người thật xaaa.

@@ -2,7 +2,7 @@
 <html
     lang="vi-VN"
     dir="ltr">
-<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=44769&amp;path=livereload" data-no-instant defer></script>
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
   <meta charset="utf-8">
 <meta name="viewport" content="width=device-width">
 <title>Hugo Configuration Introduction | Đứng lại được</title>
@@ -56,8 +56,7 @@
   
   <time datetime="2026-12-22T06:11:08&#43;07:00">December 22, 2026</time>
 
-  <h1 id="hugo-configuration--introduction">Hugo Configuration -Introduction</h1>
-<h2 id="cấu-hình-dự-án-để-sử-dụng-các-tệp-các-thư-mục-và-các-biến-hệ-thống">Cấu hình dự án để sử dụng các tệp, các thư mục và các biến hệ thống.</h2>
+  <h2 id="cấu-hình-dự-án-để-sử-dụng-các-tệp-các-thư-mục-và-các-biến-hệ-thống">Cấu hình dự án để sử dụng các tệp, các thư mục và các biến hệ thống.</h2>
 <h3 id="các-cài-đặt-chung-và-danh-mục">Các cài đặt chung và danh mục</h3>
 <p>Mỗi một khóa cấp cao nhất trong cấu hình của dự án đều là một thiết lập chung hoặc một danh mục cấu hình.</p>
 <p>Một thiết lập chung là một giá trị đơn. Một danh mục cấu hình là tập hợp các thiết lập có liên quan với nhau và được lồng bên trong đó.</p>
@@ -80,11 +79,11 @@
 <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-toml" data-lang="toml"><span style="display:flex;"><span><span style="color:#a6e22e">baseURL</span> = <span style="color:#e6db74">&#39;https://example.org/&#39;</span>
 </span></span><span style="display:flex;"><span><span style="color:#a6e22e">locale</span> = <span style="color:#e6db74">&#39;en-US&#39;</span>
 </span></span><span style="display:flex;"><span><span style="color:#a6e22e">title</span> = <span style="color:#e6db74">&#39;ABC Widgets, Inc.&#39;</span>
-</span></span></code></pre></div><p>Chỉ nên định nghĩa các thiết lập nếu có khác biệt so với các thiết lập mặc định. Một tệp cấu hình nhỏ gọn hơn sẽ dễ đọc, dễ hiểu và dễ gỡ lỗi hơn. Hãy giữ cho cấu hình của bạn thật súc tích.</p>
+</span></span></code></pre></div><p>Chỉ nên định nghĩa các thiết lập nếu có khác biệt so với các thiết lập mặc định. Một tệp cấu hình nhỏ gọn hơn sẽ dễ đọc, dễ hiểu và dễ gỡ lỗi hơn. Vì vậy hãy giữ cho cấu hình thật súc tích.</p>
 <p><a href="https://github.com/gohugoio/hugo/releases/tag/v0.167.0">Cập nhật mới trong v0.167.0</a></p>
 <p>Việc cấu hình dự án là tùy chọn. Nếu không có tệp hoặc thư mục cấu hình, Hugo sẽ sử dụng các giá trị mặc định cho mọi thiết lập. Chẳng hạn, bạn có thể xây dựng một dự án chỉ bao gồm một tệp mẫu <code>layouts/all.html</code>.</p>
 <h3 id="tệp-cấu-hình">Tệp cấu hình</h3>
-<p>Tạo một tệp cấu hình dự án tại mục gốc của thư mục dự án, đặt tên là <code>hugo.toml</code>, <code>hugo.yaml</code>, hoặc <code>hugo.json</code> , theo đúng thú tự ưu tiên đó <code>(toml &gt; yaml &gt; json)</code>.</p>
+<p>Tạo một tệp cấu hình dự án tại mục gốc của thư mục dự án, đặt tên là <code>hugo.toml</code>, <code>hugo.yaml</code>, hoặc <code>hugo.json</code> , theo đúng thứ tự ưu tiên đó <code>(toml &gt; yaml &gt; json)</code>.</p>
 <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>my-project/
 </span></span><span style="display:flex;"><span>└── hugo.toml
 </span></span></code></pre></div><p>Ví dụ, Cấu hình này chỉ định ba thiếp lập chung và hai tham số tùy chỉnh:</p>
@@ -101,7 +100,7 @@
 </span></span><span style="display:flex;"><span>        <span style="color:#a6e22e">phone</span> = <span style="color:#e6db74">&#39;+1 202-555-1212&#39;</span>
 </span></span></code></pre></div><p>Để sử dụng một tệp cấu hình khác khi đang build dự án, dùng cờ <code>--config</code>:</p>
 <pre tabindex="0"><code>hugo build --config other.toml
-</code></pre><p>Để gộp hai hay nhiều file cấu hình lại với nhau, liệt kê chúng và ngăn tách bằng dấu phẩy. Hugo tải các tệp từ trái sang phải, và bỏ qua bất kỳ tệp nào không tồn tại và không đưa ra thông báo lỗi.</p>
+</code></pre><p>Để gộp hai hay nhiều file cấu hình lại với nhau, liệt kê chúng và ngăn tách bằng dấu phẩy. Hugo tải các tệp từ trái sang phải, và bỏ qua bất kỳ tệp nào không tồn tại mà không đưa ra thông báo lỗi.</p>
 <pre tabindex="0"><code>hugo build --config a.toml,b.yaml,c.json
 </code></pre><p>Mỗi tệp sẽ ghi đè đệ quy lên các khóa bị trùng với các khóa của các tệp trước đó. Trong trường hợp có khóa bị xung đột, giá trị từ tệp được liệt kê sau cùng sẽ được ưu tiên áp dụng.</p>
 <p>Xem thêm các thông số kỹ thuật của mỗi định dạng tệp: <a href="https://toml.io/en/latest">TOML</a>, <a href="https://yaml.org/spec/">YAML</a>, và <a href="https://datatracker.ietf.org/doc/html/rfc7159">JSON</a>.</p>
@@ -116,8 +115,49 @@
 </span></span><span style="display:flex;"><span>    │   └── params.toml
 </span></span><span style="display:flex;"><span>    └── production/
 </span></span><span style="display:flex;"><span>        └── params.toml
-</span></span></code></pre></div><p>Nếu trong dự án của bạn cũng có một tệp cấu hình tại gốc của thư mục dự án, Hugo tải tệp đó trước, và nếu có một khóa xung đột, giá trị từ thư mục cấu hình được ưu tiên.</p>
+</span></span></code></pre></div><p>Nếu trong dự án của bạn cũng có một tệp cấu hình tại gốc của thư mục dự án, Hugo tải tệp đó trước, và nếu có một khóa xung đột, giá trị từ thư mục cấu hình (không phải gốc) được ưu tiên.</p>
 <p>Các danh mục cấu hình là <a href="https://gohugo.io/configuration/http-cache/"><code>HTTPCache</code></a>, <a href="https://gohugo.io/configuration/build/"><code>build</code></a>, <a href="https://gohugo.io/configuration/caches/"><code>caches</code></a>, <a href="https://gohugo.io/configuration/cascade/"><code>cascade</code></a>, <a href="https://gohugo.io/configuration/content-types/"><code>contentTypes</code></a>, <a href="https://gohugo.io/configuration/deployment/"><code>deployment</code></a>, <a href="https://gohugo.io/configuration/front-matter/"><code>frontmatter</code></a>, <a href="https://gohugo.io/configuration/imaging/"><code>imaging</code></a>, <a href="https://gohugo.io/configuration/languages/"><code>languages</code></a>, <a href="https://gohugo.io/configuration/markup/"><code>markup</code></a>, <a href="https://gohugo.io/configuration/media-types/"><code>mediaTypes</code></a>, <a href="https://gohugo.io/configuration/menus/"><code>menus</code></a>, <a href="https://gohugo.io/configuration/minify/"><code>minify</code></a>, <a href="https://gohugo.io/configuration/module/"><code>module</code></a>, <a href="https://gohugo.io/configuration/output-formats/"><code>outputFormats</code></a>, <a href="https://gohugo.io/configuration/outputs/"><code>outputs</code></a>, <a href="https://gohugo.io/configuration/page/"><code>page</code></a>, <a href="https://gohugo.io/configuration/pagination/"><code>pagination</code></a>, <a href="https://gohugo.io/configuration/params/"><code>params</code></a>, <a href="https://gohugo.io/configuration/permalinks/"><code>permalinks</code></a>, <a href="https://gohugo.io/configuration/privacy/"><code>privacy</code></a>, <a href="https://gohugo.io/configuration/related-content/"><code>related</code></a>, <a href="https://gohugo.io/configuration/roles/"><code>roles</code></a>, <a href="https://gohugo.io/configuration/search/"><code>search</code></a>, <a href="https://gohugo.io/configuration/security/"><code>security</code></a>, <a href="https://gohugo.io/configuration/segments/"><code>segments</code></a>, <a href="https://gohugo.io/configuration/server/"><code>server</code></a>, <a href="https://gohugo.io/configuration/services/"><code>services</code></a>, <a href="https://gohugo.io/configuration/sitemap/"><code>sitemap</code></a>, <a href="https://gohugo.io/configuration/taxonomies/"><code>taxonomies</code></a>, <a href="https://gohugo.io/configuration/ugly-urls/"><code>uglyURLs</code></a>, và <a href="https://gohugo.io/configuration/versions/"><code>versions</code></a>.</p>
+<h3 id="bỏ-qua-hoặc-thêm-một-danh-mục">Bỏ qua hoặc thêm một danh mục</h3>
+<p><a href="https://github.com/gohugoio/hugo/releases/tag/v0.162.0">Cập nhật mới trong v0.162.0</a></p>
+<p>Khi chia cấu hình theo cấu hình danh mục, bạn có thể bỏ qua hoặc thêm tên danh mục trong tệp thành phần. Ví dụ, các khai báo sau là tương đương nhau:</p>
+<blockquote>
+<p>config/_default/hugo.toml</p>
+</blockquote>
+<pre tabindex="0"><code>[params]
+    foo = &#39;bar&#39;
+</code></pre><blockquote>
+<p>config/_default/params.toml</p>
+</blockquote>
+<pre tabindex="0"><code>foo = &#39;bar&#39;
+</code></pre><p>Điều này cũng được áp dụng với các khóa có các giá trị là các bản đồ lát cắt, chẳng hạn như <code>menus</code>. Ví dụ, các khai báo sau là tương đương nhau:</p>
+<blockquote>
+<p>config/_default/menus.toml</p>
+</blockquote>
+<pre tabindex="0"><code>[[main]]
+    name = &#39;Home&#39;
+    pageRef = &#39;/&#39;
+    weight = 10
+</code></pre><blockquote>
+<p>config/_default/menus.toml</p>
+</blockquote>
+<pre tabindex="0"><code>[menus]
+    [[menus.main]]
+        name = &#39;Home&#39;
+        pageRef = &#39;/&#39;
+        weight = 10
+</code></pre><p>Với các khóa kiểu lát cắt thuần như <code>cascade</code> và <code>permalinks</code>, luôn thêm tên danh mục. Ví dụ:</p>
+<blockquote>
+<p>config/_default/cascade.toml</p>
+</blockquote>
+<pre tabindex="0"><code>[[cascade]]
+    [cascade.params]
+        color = &#39;red&#39;
+    [cascade.target]
+        parh = &#39;/articles/**&#39;
+</code></pre><blockquote>
+<p>Note:</p>
+<p>Hugo chỉ giải mã danh mục khi nó là khóa duy nhất trong tệp và khớp với tên cơ sở của tệp.</p>
+</blockquote>
 
   
 
