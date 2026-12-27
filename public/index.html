@@ -3,7 +3,7 @@
     lang="vi-VN"
     dir="ltr">
 <head>
-	<meta name="generator" content="Hugo 0.154.5"><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+	<meta name="generator" content="Hugo 0.154.5"><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=44769&amp;path=livereload" data-no-instant defer></script>
   <meta charset="utf-8">
 <meta name="viewport" content="width=device-width">
 <title>Đứng lại được</title>
@@ -35,7 +35,7 @@
   <nav>
     <ul id="nav-menu">
     <li id="nav-menu-item">
-      <a aria-current="page" class="active" href="/">Home</a>
+      <a href="/">Home</a>
     </li>
     <li id="nav-menu-item">
       <a href="/posts/">Posts</a>
@@ -79,69 +79,10 @@ Hugo Configuration Introduction
 class="post-item-content"
 >
 
+Hugo Configuration -Introduction Cấu hình dự án để sử dụng các tệp, các thư mục và các biến hệ thống. Các cài đặt chung và danh mục Mỗi một khóa cấp cao nhất trong cấu hình của dự án đều là một thiết lập chung hoặc một danh mục cấu hình.
+Một thiết lập chung là một giá trị đơn. Một danh mục cấu hình là tập hợp các thiết lập có liên quan với nhau và được lồng bên trong đó.
 
-<h1 id="hugo-configuration--introduction">Hugo Configuration -Introduction</h1>
-<h2 id="cấu-hình-dự-án-để-sử-dụng-các-tệp-các-thư-mục-và-các-biến-hệ-thống">Cấu hình dự án để sử dụng các tệp, các thư mục và các biến hệ thống.</h2>
-<h3 id="các-cài-đặt-chung-và-danh-mục">Các cài đặt chung và danh mục</h3>
-<p>Mỗi một khóa cấp cao nhất trong cấu hình của dự án đều là một thiết lập chung hoặc một danh mục cấu hình.</p>
-<p>Một thiết lập chung là một giá trị đơn. Một danh mục cấu hình là tập hợp các thiết lập có liên quan với nhau và được lồng bên trong đó.</p>
-<blockquote>
-<p>Hugo.toml</p>
-</blockquote>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-toml" data-lang="toml"><span style="display:flex;"><span><span style="color:#a6e22e">baseURL</span> = <span style="color:#e6db74">&#39;https://example.org/&#39;</span>
-</span></span><span style="display:flex;"><span><span style="color:#a6e22e">locale</span> = <span style="color:#e6db74">&#39;en-US&#39;</span>
-</span></span><span style="display:flex;"><span><span style="color:#a6e22e">title</span> = <span style="color:#e6db74">&#39;ABC Widgets, Inc.&#39;</span>
-</span></span><span style="display:flex;"><span>[<span style="color:#a6e22e">imaging</span>]
-</span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">resampleFilter</span> = <span style="color:#e6db74">&#39;lanczos&#39;</span>
-</span></span><span style="display:flex;"><span>[<span style="color:#a6e22e">params</span>]
-</span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">subtitle</span> = <span style="color:#e6db74">&#39;The Best Widgets on Earth&#39;</span>
-</span></span></code></pre></div><p>Ở ví dụ trên, <strong><!-- raw HTML omitted -->baseURL<!-- raw HTML omitted --></strong>, <strong><!-- raw HTML omitted -->locale<!-- raw HTML omitted --></strong>, và <strong><!-- raw HTML omitted -->title<!-- raw HTML omitted --></strong> là các cấu hình chung, trong khi <strong><!-- raw HTML omitted -->imaging<!-- raw HTML omitted --></strong> và <strong><!-- raw HTML omitted -->params<!-- raw HTML omitted --></strong> là các danh mục cấu hình.</p>
-<h3 id="các-thiết-lập-mặc-định-hữu-ích">Các thiết lập mặc định hữu ích</h3>
-<p>Hugo cung cấp rất nhiều các thiết lập cấu hình, nhưng thường thì các thiết lập mặc định đã đủ dùng. Một dự án mới điển hình chỉ cần định rõ các thiết lập sau:</p>
-<blockquote>
-<p>hugo.toml</p>
-</blockquote>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-toml" data-lang="toml"><span style="display:flex;"><span><span style="color:#a6e22e">baseURL</span> = <span style="color:#e6db74">&#39;https://example.org/&#39;</span>
-</span></span><span style="display:flex;"><span><span style="color:#a6e22e">locale</span> = <span style="color:#e6db74">&#39;en-US&#39;</span>
-</span></span><span style="display:flex;"><span><span style="color:#a6e22e">title</span> = <span style="color:#e6db74">&#39;ABC Widgets, Inc.&#39;</span>
-</span></span></code></pre></div><p>Chỉ nên định nghĩa các thiết lập nếu có khác biệt so với các thiết lập mặc định. Một tệp cấu hình nhỏ gọn hơn sẽ dễ đọc, dễ hiểu và dễ gỡ lỗi hơn. Hãy giữ cho cấu hình của bạn thật súc tích.</p>
-<p><a href="https://github.com/gohugoio/hugo/releases/tag/v0.167.0">Cập nhật mới trong v0.167.0</a></p>
-<p>Việc cấu hình dự án là tùy chọn. Nếu không có tệp hoặc thư mục cấu hình, Hugo sẽ sử dụng các giá trị mặc định cho mọi thiết lập. Chẳng hạn, bạn có thể xây dựng một dự án chỉ bao gồm một tệp mẫu <code>layouts/all.html</code>.</p>
-<h3 id="tệp-cấu-hình">Tệp cấu hình</h3>
-<p>Tạo một tệp cấu hình dự án tại mục gốc của thư mục dự án, đặt tên là <code>hugo.toml</code>, <code>hugo.yaml</code>, hoặc <code>hugo.json</code> , theo đúng thú tự ưu tiên đó <code>(toml &gt; yaml &gt; json)</code>.</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>my-project/
-</span></span><span style="display:flex;"><span>└── hugo.toml
-</span></span></code></pre></div><p>Ví dụ, Cấu hình này chỉ định ba thiếp lập chung và hai tham số tùy chỉnh:</p>
-<blockquote>
-<p>hugo.toml</p>
-</blockquote>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-toml" data-lang="toml"><span style="display:flex;"><span><span style="color:#a6e22e">baseURL</span> = <span style="color:#e6db74">&#39;https://example.org/&#39;</span>
-</span></span><span style="display:flex;"><span><span style="color:#a6e22e">locale</span> = <span style="color:#e6db74">&#39;en-US&#39;</span>
-</span></span><span style="display:flex;"><span><span style="color:#a6e22e">title</span> = <span style="color:#e6db74">&#39;ABC Widgets, Inc.&#39;</span>
-</span></span><span style="display:flex;"><span>[<span style="color:#a6e22e">params</span>]
-</span></span><span style="display:flex;"><span>  <span style="color:#a6e22e">subtitle</span> = <span style="color:#e6db74">&#39;The Best Widgets on Earth&#39;</span>
-</span></span><span style="display:flex;"><span>    [<span style="color:#a6e22e">params</span>.<span style="color:#a6e22e">contact</span>]
-</span></span><span style="display:flex;"><span>        <span style="color:#a6e22e">email</span> = <span style="color:#e6db74">&#39;info@example.org&#39;</span>
-</span></span><span style="display:flex;"><span>        <span style="color:#a6e22e">phone</span> = <span style="color:#e6db74">&#39;+1 202-555-1212&#39;</span>
-</span></span></code></pre></div><p>Để sử dụng một tệp cấu hình khác khi đang build dự án, dùng cờ <code>--config</code>:</p>
-<pre tabindex="0"><code>hugo build --config other.toml
-</code></pre><p>Để gộp hai hay nhiều file cấu hình lại với nhau, liệt kê chúng và ngăn tách bằng dấu phẩy. Hugo tải các tệp từ trái sang phải, và bỏ qua bất kỳ tệp nào không tồn tại và không đưa ra thông báo lỗi.</p>
-<pre tabindex="0"><code>hugo build --config a.toml,b.yaml,c.json
-</code></pre><p>Mỗi tệp sẽ ghi đè đệ quy lên các khóa bị trùng với các khóa của các tệp trước đó. Trong trường hợp có khóa bị xung đột, giá trị từ tệp được liệt kê sau cùng sẽ được ưu tiên áp dụng.</p>
-<p>Xem thêm các thông số kỹ thuật của mỗi định dạng tệp: <a href="https://toml.io/en/latest">TOML</a>, <a href="https://yaml.org/spec/">YAML</a>, và <a href="https://datatracker.ietf.org/doc/html/rfc7159">JSON</a>.</p>
-<h3 id="thư-mục-cấu-hình">Thư mục Cấu hình</h3>
-<p>Thay vì một tệp cấu hình cho dự án, chia cấu hình của bạn ra theo biến môi trường, cấu hình danh mục, và ngôn ngữ. Hugo tải thư mục <strong>_default</strong> trước tiên, sau đó đến thư mục biến môi trường hiện tại, và nếu có một khóa đột, giá trị của khóa trong thư mục biến môi trường đặc thù sẽ được ưu tiên. Ví dụ:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>my-project/
-</span></span><span style="display:flex;"><span>└── config/
-</span></span><span style="display:flex;"><span>    ├── _default/
-</span></span><span style="display:flex;"><span>    │   ├── hugo.toml
-</span></span><span style="display:flex;"><span>    │   ├── menus.en.toml
-</span></span><span style="display:flex;"><span>    │   ├── menus.de.toml
-</span></span><span style="display:flex;"><span>    │   └── params.toml
-</span></span><span style="display:flex;"><span>    └── production/
-</span></span><span style="display:flex;"><span>        └── params.toml
-</span></span></code></pre></div><p>Nếu trong dự án của bạn cũng có một tệp cấu hình tại gốc của thư mục dự án, Hugo tải tệp đó trước, và nếu có một khóa xung đột, giá trị từ thư mục cấu hình được ưu tiên.</p>
-<p>Các danh mục cấu hình là <a href="https://gohugo.io/configuration/http-cache/"><code>HTTPCache</code></a>, <a href="https://gohugo.io/configuration/build/"><code>build</code></a>, <a href="https://gohugo.io/configuration/caches/"><code>caches</code></a>, <a href="https://gohugo.io/configuration/cascade/"><code>cascade</code></a>, <a href="https://gohugo.io/configuration/content-types/"><code>contentTypes</code></a>, <a href="https://gohugo.io/configuration/deployment/"><code>deployment</code></a>, <a href="https://gohugo.io/configuration/front-matter/"><code>frontmatter</code></a>, <a href="https://gohugo.io/configuration/imaging/"><code>imaging</code></a>, <a href="https://gohugo.io/configuration/languages/"><code>languages</code></a>, <a href="https://gohugo.io/configuration/markup/"><code>markup</code></a>, <a href="https://gohugo.io/configuration/media-types/"><code>mediaTypes</code></a>, <a href="https://gohugo.io/configuration/menus/"><code>menus</code></a>, <a href="https://gohugo.io/configuration/minify/"><code>minify</code></a>, <a href="https://gohugo.io/configuration/module/"><code>module</code></a>, <a href="https://gohugo.io/configuration/output-formats/"><code>outputFormats</code></a>, <a href="https://gohugo.io/configuration/outputs/"><code>outputs</code></a>, <a href="https://gohugo.io/configuration/page/"><code>page</code></a>, <a href="https://gohugo.io/configuration/pagination/"><code>pagination</code></a>, <a href="https://gohugo.io/configuration/params/"><code>params</code></a>, <a href="https://gohugo.io/configuration/permalinks/"><code>permalinks</code></a>, <a href="https://gohugo.io/configuration/privacy/"><code>privacy</code></a>, <a href="https://gohugo.io/configuration/related-content/"><code>related</code></a>, <a href="https://gohugo.io/configuration/roles/"><code>roles</code></a>, <a href="https://gohugo.io/configuration/search/"><code>search</code></a>, <a href="https://gohugo.io/configuration/security/"><code>security</code></a>, <a href="https://gohugo.io/configuration/segments/"><code>segments</code></a>, <a href="https://gohugo.io/configuration/server/"><code>server</code></a>, <a href="https://gohugo.io/configuration/services/"><code>services</code></a>, <a href="https://gohugo.io/configuration/sitemap/"><code>sitemap</code></a>, <a href="https://gohugo.io/configuration/taxonomies/"><code>taxonomies</code></a>, <a href="https://gohugo.io/configuration/ugly-urls/"><code>uglyURLs</code></a>, và <a href="https://gohugo.io/configuration/versions/"><code>versions</code></a>.</p>
+Để lại dòng này khi đang tìm cách làm cho phần tóm tắt có thể xuống dòng được
 
 
 </div>
@@ -166,843 +107,9 @@ Header Glass
 class="post-item-content"
 >
 
+ Đứng lại được Một góc nhỏ lưu lại những điều hay
 
-
-  <style>
-    :root {
-      --ink: #1f1433;
-      --mx: 28%;  /* vị trí nguồn sáng
-                (JS cập nhật theo con trỏ) */
-      --my: 18%;
-      --tilt-x: 0deg;
-      --tilt-y: 0deg;
-    }
-
-    * { box-sizing: border-box; }
-
-    .body-lens-glass {
-      margin: 0;
-      min-height: 22rem;
-      width: 100%;
-      display: grid;
-      place-items: center;
-      padding: 12px 22px;
-      overflow-x: hidden;
-      color: #fff;
-      font-family: Inter, "Segoe UI", Arial, sans-serif;
-      background:
-        radial-gradient(ellipse at 10% 10%,
-                        rgba(160, 100, 255, .50),
-                        transparent 36%),
-        radial-gradient(ellipse at 90% 80%,
-                        rgba(255, 90, 200, .32),
-                        transparent 38%),
-        linear-gradient(135deg,
-                        #130a2b 0%,
-                        #2b1a55 50%,
-                        #150c2e 100%);
-    }
-
-    /* ---------- Phông nền:
-    có vật thể sắc nét để thấy được khúc xạ
-    ---------- */
-    .backdrop {
-      position: fixed;
-      inset: 0;
-      z-index: -1;
-      overflow: hidden;
-      pointer-events: none;
-    }
-
-    /* lưới mảnh: khi đi qua rìa kính sẽ bị uốn cong */
-    .backdrop .grid {
-      position: absolute;
-      inset: -10%;
-      background-image:
-        linear-gradient(
-        rgba(255,255,255,.10) 1px,
-        transparent 1px),
-        linear-gradient(90deg,
-        rgba(255,255,255,.10) 1px,
-        transparent 1px);
-      background-size: 27px 27px;
-      mask-image: radial-gradient(
-                    ellipse at center,
-                    #000 30%,
-                    transparent 78%);
-      -webkit-mask-image: radial-gradient(
-                    ellipse at center,
-                    #000 30%,
-                    transparent 78%);
-    }
-
-    .orb {
-      position: absolute;
-      border-radius: 50%;
-      animation: drift 16s ease-in-out infinite alternate;
-    }
-    .orb.o1 {
-        width: 300px;
-        height: 300px;
-        left: 6%;
-        top: 18%;
-        background: radial-gradient(circle at 35% 30%,
-                                    #ffd0ff,
-                                    #b45cff 55%,
-                                    #5a2bd6);
-    }
-    .orb.o2 {
-        width: 190px;
-        height: 190px;
-        right: 12%;
-        top: 12%;
-        background: radial-gradient(circle at 35% 30%,
-                                    #fff1c2,
-                                    #ff9a5c 55%,
-                                    #d6457a);
-        animation-delay: -5s;
-    }
-    .orb.o3 {
-        width: 250px;
-        height: 250px;
-        right: 28%;
-        bottom: 6%;
-        background: radial-gradient(circle at 35% 30%,
-                                    #c9f3ff,
-                                    #5cb8ff 55%,
-                                    #5a46e6);
-        animation-delay: -9s;
-    }
-    .orb.o4 {
-        width: 90px;
-        height: 90px;
-        left: 38%;
-        bottom: 14%;
-        background: radial-gradient(circle at 35% 30%,
-                                #fff,
-                                #ff7ee0 60%,
-                                #a23bff);
-        animation-delay: -2s;
-    }
-
-    .ring {
-      position: absolute;
-      border-radius: 50%;
-      border: 2px solid rgba(255,255,255,.35);
-    }
-    .ring.r1 {
-        width: 420px;
-        height: 420px;
-        left: 18%;
-        top: 28%;
-    }
-    .ring.r2 {
-        width: 260px;
-        height: 260px;
-        right: 8%;
-        bottom: 22%;
-        border-color: rgba(255,190,255,.4);
-    }
-
-    @keyframes drift {
-      from { transform:
-          translate3d(0,0,0)
-          scale(.96); }
-      to   { transform:
-          translate3d(34px, 22px, 0)
-          scale(1.08); }
-    }
-
-    /* ---------- Cảnh ---------- */
-    .scene {
-      width: 90%;
-      position: absolute;
-      perspective: 1200px;
-    }
-
-    /* ---------- Tấm kính chính ---------- */
-    .glass-header {
-      min-height: 230px;
-      width: 100%;
-      display: flex;
-      align-items: center;
-      gap: 30px;
-      padding: 36px 40px;
-      overflow: hidden;
-      border-radius: 38px;
-      transform: rotateX(var(--tilt-x))
-                 rotateY(var(--tilt-y));
-      transition: transform .25s ease-out;
-
-      background:
-        linear-gradient(135deg,
-          rgba(255,255,255,.34) 0%,
-          rgba(230,210,255,.20) 45%,
-          rgba(255,220,255,.26) 100%);
-      -webkit-backdrop-filter:
-        blur(10px)
-        saturate(190%)
-        brightness(1.22);
-      backdrop-filter:
-        blur(10px)
-        saturate(190%)
-        brightness(1.22);
-
-      box-shadow:
-        /* bóng đổ + hào quang ngoài */
-        0 30px 70px
-        rgba(6, 2, 22, .45),
-        0 0 40px
-        rgba(190, 120, 255, .35),
-        /* cạnh vát dày của kính: sáng trên-trái, tối dưới-phải */
-        inset 2px 2px 3px
-        rgba(255,255,255,.85),
-        inset -2px -3px 4px
-        rgba(120, 70, 200, .45),
-        /* tán sắc ở viền (chromatic aberration) */
-        inset 5px 5px 0 -3px
-        rgba(255, 90, 190, .45),
-        inset -5px -5px 0 -3px
-        rgba(80, 220, 255, .50),
-        /* ánh sáng dồn vào trong từ mép */
-        inset 0 22px 34px -18px
-        rgba(255,255,255,.55),
-        inset 0 -30px 40px -24px
-        rgba(200, 140, 255, .65);
-    }
-
-    /* Chỉ bật khúc xạ thật trên trình duyệt Chromium (JS thêm class này) */
-    .glass-header.refract {
-      -webkit-backdrop-filter:
-          url(#lens-refraction)
-          blur(6px)
-          saturate(190%)
-          brightness(1.22);
-      backdrop-filter:
-          url(#lens-refraction)
-          blur(6px)
-          saturate(190%)
-          brightness(1.22);
-    }
-
-    /* Điểm sáng phản chiếu bám theo con trỏ
-    + dải sáng chéo */
-    .glass-header::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      z-index: -1;
-      border-radius: inherit;
-      pointer-events: none;
-      background:
-        radial-gradient(
-            circle 240px at var(--mx) var(--my),
-            rgba(255,255,255,.62),
-            rgba(255,255,255,.14) 45%,
-            transparent 70%),
-        linear-gradient(
-            115deg,
-            transparent 8%,
-            rgba(255,255,255,.28) 22%,
-            rgba(255,255,255,.04) 34%,
-            transparent 46%,
-            rgba(255,170,255,.16) 70%,
-            rgba(255,255,255,.22) 84%,
-            transparent 96%);
-      mix-blend-mode: screen;
-    }
-
-    /* Viền sáng chạy quanh kính: mảnh, nhiều màu như cạnh lăng kính */
-    .glass-header::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      z-index: 3;
-      border-radius: inherit;
-      padding: 1.5px;
-      pointer-events: none;
-      background: conic-gradient(
-        from 210deg at var(--mx) var(--my),
-        rgba(255,255,255,.95),
-        rgba(120,230,255,.75),
-        rgba(190,130,255,.35),
-        rgba(255,120,210,.75),
-        rgba(255,255,255,.95),
-        rgba(255,190,120,.6),
-        rgba(190,130,255,.35),
-        rgba(255,255,255,.95));
-      -webkit-mask:
-        linear-gradient(#fff 0 0) content-box,
-        linear-gradient(#fff 0 0);
-      -webkit-mask-composite: xor;
-      mask-composite: exclude;
-    }
-
-    /* Vệt sáng quét ngang định kỳ */
-    .sweep {
-      position: absolute;
-      inset: 0;
-      z-index: 2;
-      pointer-events: none;
-      overflow: hidden;
-      border-radius: inherit;
-    }
-    .sweep::before {
-      content: "";
-      position: absolute;
-      top: -20%;
-      bottom: -20%;
-      width: 22%;
-      left: -30%;
-      transform: skewX(-22deg);
-      background: linear-gradient(90deg,
-        transparent,
-        rgba(255,255,255,.38),
-        rgba(255,220,255,.18),
-        transparent);
-      animation: sweep 7.5s ease-in-out infinite;
-    }
-    @keyframes sweep {
-      0%, 55% { left: -30%; opacity: 0; }
-      60%     { opacity: 1; }
-      92%     { left: 115%; opacity: 1; }
-      100%    { left: 115%; opacity: 0; }
-    }
-
-    /* Điểm hội tụ ánh sáng ở mép dưới (caustic) */
-    .caustic-in {
-      position: absolute;
-      left: 12%;
-      right: 12%;
-      bottom: -26px;
-      height: 56px;
-      z-index: 1;
-      border-radius: 50%;
-      pointer-events: none;
-      background: linear-gradient(
-        90deg,
-        rgba(120,230,255,.55), rgba(255,255,255,.8),
-        rgba(255,130,220,.6), rgba(255,200,130,.5));
-      filter: blur(20px);
-      opacity: .75;
-    }
-
-    /* Vệt sáng đổ xuống "mặt bàn" bên dưới tấm kính */
-    .floor-caustic {
-      position: absolute;
-      left: 10%;
-      right: 10%;
-      bottom: -42px;
-      height: 46px;
-      z-index: -1;
-      pointer-events: none;
-      border-radius: 50%;
-      background:linear-gradient(
-        90deg,
-        rgba(110,220,255,.45), rgba(210,150,255,.55),
-        rgba(255,120,210,.5), rgba(255,200,130,.4));
-      filter: blur(24px);
-      opacity: .8;
-    }
-
-    /* ---------- Thấu kính tròn chứa hình minh họa ---------- */
-    .art {
-      flex: 0 0 170px;
-      height: 170px;
-      display: grid;
-      place-items: center;
-      position: relative;
-      z-index: 1;
-    }
-
-    .lens {
-      position: relative;
-      width: 156px;
-      height: 156px;
-      border-radius: 50%;
-      display: grid;
-      place-items: center;
-      overflow: hidden;
-      background:
-        radial-gradient(circle at 50% 55%,
-        rgba(255,255,255,.10),
-        rgba(255,255,255,.02) 60%),
-        radial-gradient(circle at 50% 50%,
-        rgba(160,120,255,.18),
-        rgba(255,160,230,.16));
-      box-shadow:
-        0 14px 30px rgba(20, 6, 50, .40),
-        0 0 28px rgba(210,150,255,.55),
-        inset 0 0 0 1.5px rgba(255,255,255,.70),
-        inset 6px 8px 14px rgba(255,255,255,.45),
-        inset -10px -12px 20px rgba(130,80,230,.50),
-        inset 4px 4px 0 -2px rgba(255,90,190,.45),
-        inset -4px -4px 0 -2px rgba(80,220,255,.55);
-    }
-
-    /* Vòng cầu vồng mỏng quanh thấu kính */
-    .lens::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      border-radius: 50%;
-      padding: 3px;
-      background: conic-gradient(from 20deg,
-        #ff8ad8, #ffd68a, #9dffb8,
-        #7ee6ff, #b69aff, #ff8ad8);
-      -webkit-mask:
-        linear-gradient(#fff 0 0) content-box,
-        linear-gradient(#fff 0 0);
-      -webkit-mask-composite: xor;
-      mask-composite: exclude;
-      opacity: .55;
-      filter: blur(.4px);
-      z-index: 3;
-    }
-
-    /* Hai điểm phản chiếu: lưỡi liềm trên-trái và chấm nhỏ dưới-phải */
-    .lens::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      border-radius: 50%;
-      z-index: 3;
-      pointer-events: none;
-      background:
-        radial-gradient(ellipse 46% 26% at 30% 18%,
-                        rgba(255,255,255,.88),
-                        transparent 70%),
-        radial-gradient(ellipse 18% 10% at 74% 84%,
-                        rgba(255,255,255,.65),
-                        transparent 72%),
-        radial-gradient(circle at 50% 50%,
-                        transparent 58%,
-                        rgba(210,160,255,.28) 100%);
-    }
-
-    .quill {
-      width: 112px;
-      height: 112px;
-      /* phóng đại nhẹ ở giữa như qua thấu kính lồi */
-      transform: rotate(-12deg)
-                 scale(1.14)
-                 translate(
-                     calc(var(--px, 0) * 1px),
-                     calc(var(--py, 0) * 1px)
-                 );
-      transition: transform .2s ease-out;
-      filter: drop-shadow(
-                0 6px 10px
-                rgba(36,20,14,.30)
-              );
-      position: relative;
-      z-index: 2;
-    }
-    .quill img {
-        width: 90%;
-        height: 90%;
-        overflow: visible;
-    }
-
-    /* ---------- Thương hiệu ---------- */
-    .brand {
-      flex: 1 1 auto;
-      min-width: 230px;
-      position: relative;
-      z-index: 1;
-    }
-
-    .brand h1 {
-      margin: 0;
-      color: var(--ink);
-      font-size: clamp(24px, 531vw, 42px);
-      line-height: 1.08;
-      letter-spacing: -2.2px;
-      font-weight: 800;
-      white-space: nowrap;
-      text-shadow:
-        0 1px 0 rgba(255,255,255,.55),
-        0 0 22px rgba(255,255,255,.35),
-        1.5px 1.5px 0 rgba(255,110,200,.18),
-        -1.5px -1.5px 0 rgba(90,210,255,.18);
-    }
-
-    .brand p {
-      margin: 12px 0 0 4px;
-      color: rgba(38, 26, 58, .75);
-      font-size: 14px;
-      letter-spacing: 2.6px;
-      text-transform: uppercase;
-      font-weight: 600;
-    }
-
-    /* ---------- Menu: các viên thấu kính nhỏ ---------- */
-    .glass-nav {
-      display: flex;
-      justify-content: flex-end;
-      gap: 10px;
-      flex: 0 0 auto;
-      align-self: flex-end;
-      margin-top: 1rem;
-      padding-bottom: 6px;
-      position: relative;
-      z-index: 1;
-    }
-
-    .glass-nav a {
-      position: relative;
-      overflow: hidden;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 9px;
-      min-width: 96px;
-      padding: 13px 18px;
-      border-radius: 999px;
-      color: #fffaf5;
-      text-decoration: none;
-      font-size: 14px;
-      font-weight: 700;
-      text-shadow: 0 1px 2px rgba(80, 30, 10, .45);
-      background:
-        linear-gradient(160deg,
-        rgba(255,190,140,.60),
-        rgba(196,100,60,.72));
-      box-shadow:
-        0 10px 20px rgba(60, 25, 20, .30),
-        0 0 18px rgba(255,170,110,.30),
-        inset 0 1.5px 1px rgba(255,255,255,.85),
-        inset 0 -5px 8px rgba(130, 50, 20, .35),
-        inset 2px 0 0 -1px rgba(255,100,190,.35),
-        inset -2px 0 0 -1px rgba(90,220,255,.40);
-      transition:
-        transform .25s cubic-bezier(.3,1.5,.5,1),
-        filter .2s ease,
-        box-shadow .2s ease;
-    }
-
-    /* mặt lồi: vệt sáng nằm nửa trên */
-    .glass-nav a::before {
-      content: "";
-      position: absolute;
-      left: 8%;
-      right: 8%;
-      top: 3px;
-      height: 46%;
-      border-radius: 999px;
-      background: linear-gradient(
-                180deg,
-                rgba(255,255,255,.65),
-                rgba(255,255,255,.04));
-      pointer-events: none;
-    }
-
-    .glass-nav a:hover {
-      transform: translateY(-4px) scale(1.07);
-      filter: brightness(1.1) saturate(1.1);
-      box-shadow:
-        0 16px 28px rgba(60, 25, 20, .34),
-        0 0 28px rgba(255,180,120,.55),
-        inset 0 1.5px 1px rgba(255,255,255,.95),
-        inset 0 -5px 8px rgba(130, 50, 20, .35),
-        inset 2px 0 0 -1px rgba(255,100,190,.45),
-        inset -2px 0 0 -1px rgba(90,220,255,.50);
-    }
-
-    .glass-nav a:focus-visible {
-        outline: 3px solid #fff;
-        outline-offset: 4px;
-    }
-    .glass-nav svg {
-        width: 16px;
-        height: 16px;
-        position: relative;
-    }
-
-    .caption {
-      margin: 56px 0 0;
-      color: rgba(255,255,255,.55);
-      text-align: center;
-      font-size: 12px;
-      letter-spacing: 1.4px;
-    }
-
-    @media (max-width: 760px) {
-      body { padding: 22px 14px; }
-      .glass-header {
-        min-height: 0;
-        flex-direction: column;
-        gap: 12px;
-        padding: 26px 18px 24px;
-        border-radius: 28px;
-        text-align: center;
-      }
-      .art {
-          flex-basis: auto;
-          height: 130px;
-      }
-      .lens {
-          width: 118px;
-          height: 118px;
-      }
-      .quill {
-          width: 84px;
-          height: 84px;
-      }
-      .brand { min-width: 0; }
-      .brand h1 {
-          white-space: normal;
-          font-size: clamp(32px, 9vw, 48px);
-          letter-spacing: -1.5px;
-      }
-      .brand p {
-          margin-top: 8px;
-          font-size: 11px;
-      }
-      .glass-nav {
-          align-self: center;
-          padding: 10px 0 0;
-          width: 100%;
-          justify-content: center;
-          gap: 8px;
-      }
-      .glass-nav a {
-          min-width: 0;
-          flex: 1;
-          padding: 12px 8px;
-          font-size: 13px;
-      }
-      .caption { margin-top: 44px; }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after {
-          transition: none !important;
-          animation: none !important;
-      }
-    }
-  </style>
-
-<div class="body-lens-glass">
-  <!-- Bản đồ khúc xạ: JS sẽ tạo ảnh displacement khớp kích thước glass-header -->
-  <svg
-      width="0"
-      height="0"
-      style="position:absolute"
-      aria-hidden="true"
-  >
-    <filter
-        id="lens-refraction" x="0" y="0"
-        width="100%" height="100%"
-        color-interpolation-filters="sRGB"
-    >
-      <feImage
-          id="lens-map"
-          x="0" y="0"
-          width="1120" height="230"
-          preserveAspectRatio="none"
-          result="map"
-      />
-      <feDisplacementMap
-          in="SourceGraphic"
-          in2="map"
-          scale="46"
-          xChannelSelector="R" yChannelSelector="G"
-      />
-    </filter>
-  </svg>
-
-  <div class="backdrop" aria-hidden="true">
-    <div class="grid"></div>
-    <div class="ring r1"></div>
-    <div class="ring r2"></div>
-    <div class="orb o1"></div>
-    <div class="orb o2"></div>
-    <div class="orb o3"></div>
-    <div class="orb o4"></div>
-  </div>
-
-  <div class="scene">
-    <div class="glass-header" id="glass">
-
-      <div class="sweep" aria-hidden="true">
-      </div>
-      <div class="caustic-in" aria-hidden="true">
-      </div>
-      <div class="floor-caustic" aria-hidden="true">
-      </div>
-
-      <div class="art" aria-hidden="true">
-        <div class="lens">
-          <div class="quill" id="quill">
-            <img
-                src="/favicon.ico"
-                alt="home"
-                width="110px"
-            />
-            <!--
-            <svg viewBox="0 0 140 140" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M28 111C47 89 62 58 112 15C111 48 96 91 45 119C37 123 27 119 28 111Z" fill="#F7E4C6" stroke="#FFF4DF" stroke-width="2"/>
-              <path d="M36 111C59 84 78 58 109 20" stroke="#B58A57" stroke-width="2.5" stroke-linecap="round"/>
-              <path d="M53 91L43 73M66 77L57 56M80 62L74 42M94 46L91 31M51 93L72 91M66 77L89 75M80 62L101 59" stroke="#C9A477" stroke-width="1.7" stroke-linecap="round"/>
-              <path d="M26 112L18 124" stroke="#F7E4C6" stroke-width="3" stroke-linecap="round"/>
-              <path d="M16 124C17 115 29 109 37 114C40 120 31 130 22 130C18 130 15 128 16 124Z" fill="#E8B86D" stroke="#FFF0D3" stroke-width="1.5"/>
-              <path d="M20 124L34 118" stroke="#8B5C35" stroke-width="1.5"/>
-              <circle cx="113" cy="17" r="3" fill="#FFD58A"/>
-              <path d="M20 38L23 47L32 50L23 53L20 62L17 53L8 50L17 47L20 38Z" fill="#FFD58A"/>
-            </svg>
-            -->
-          </div>
-        </div>
-      </div>
-
-      <div>
-      <div class="brand">
-        <h1>Đứng lại được</h1>
-        <p>Một góc nhỏ lưu lại những điều hay</p>
-      </div>
-
-      <nav class="glass-nav" aria-label="Điều hướng chính">
-        <a href="#home">
-            <svg
-              viewBox="0 0 24 24"
-              fill="currentColor"
-              aria-hidden="true">
-                  <path
-                      d="m3 10 9-7 9 7v10a1
-                      1 0 0 1-1 1h-5v-7H9v7H4a1
-                      1 0 0 1-1-1V10Z"
-                  />
-            </svg>
-          Home
-        </a>
-        <a href="#posts">
-            <svg
-              viewBox="0 0 24 24"
-              fill="currentColor"
-              aria-hidden="true">
-                  <path d="M6 2h9l5 5v15H6a2 2 0
-                      0 1-2-2V4a2 2 0 0 1 2-2Zm8
-                      1.5V8h4.5M8 12h8M8 16h8"/>
-            </svg>
-          Posts
-        </a>
-        <a href="#tags">
-            <svg
-              viewBox="0 0 24 24"
-              fill="currentColor"
-              aria-hidden="true">
-                  <path d="M20.6 13.4 13.4 20.6a2 2
-                      0 0 1-2.8 0L2 12V3h9l9.6 7.6a2
-                      2 0 0 1 0 2.8ZM7 8.5A1.5 1.5 0
-                     1 0 7 5.5a1.5 1.5 0 0 0 0 3Z"/>
-            </svg>
-          Tags
-        </a>
-      </nav>
-</div>
-    </div>
-    <p class="caption">GLASSMORPHISM · LENS CONCEPT</p>
-  </div>
-
-  <script>
-    (function () {
-      var glass = document.getElementById('glass');
-      var quill = document.getElementById('quill');
-      var root = document.documentElement;
-      var reduce = window
-                   .matchMedia
-                      ('
-                      (prefers-reduced-motion: reduce)
-                      ')
-                   .matches;
-      var pointerActive = false;
-
-      /* 1) Khúc xạ thật ở rìa kính (Chromium). Trình duyệt khác dùng bản blur dự phòng. */
-      var ua = navigator.userAgent;
-      var isChromium = /Chrome|Chromium|CriOS|Edg\//
-          .test(ua) && !/Firefox/
-          .test(ua);
-      var feImage = document.getElementById('lens-map');
-
-      function buildMap() {
-        var w = Math.round(glass.offsetWidth);
-        var h = Math.round(glass.offsetHeight);
-        var b = Math.min(
-          70,
-          Math.round(
-                    Math.min(w, h) * 0.3
-                    )
-        ); // độ rộng vùng vát
-        var svg =
-          "<svg xmlns='http://www.w3.org/2000/svg' width='" + w + "' height='" + h + "'>" +
-          "<defs>" +
-          "<linearGradient id='l' x1='0' x2='1' y1='0' y2='0'><stop offset='0' stop-color='rgb(255,128,128)'/><stop offset='1' stop-color='rgb(128,128,128)'/></linearGradient>" +
-          "<linearGradient id='r' x1='0' x2='1' y1='0' y2='0'><stop offset='0' stop-color='rgb(128,128,128)'/><stop offset='1' stop-color='rgb(0,128,128)'/></linearGradient>" +
-          "<linearGradient id='t' x1='0' x2='0' y1='0' y2='1'><stop offset='0' stop-color='rgb(128,255,128)'/><stop offset='1' stop-color='rgb(128,128,128)'/></linearGradient>" +
-          "<linearGradient id='d' x1='0' x2='0' y1='0' y2='1'><stop offset='0' stop-color='rgb(128,128,128)'/><stop offset='1' stop-color='rgb(128,0,128)'/></linearGradient>" +
-          "</defs>" +
-          "<rect width='" + w + "' height='" + h + "' fill='rgb(128,128,128)'/>" +
-          "<rect x='0' y='0' width='" + w + "' height='" + b + "' fill='url(#t)'/>" +
-          "<rect x='0' y='" + (h - b) + "' width='" + w + "' height='" + b + "' fill='url(#d)'/>" +
-          "<rect x='0' y='" + b + "' width='" + b + "' height='" + (h - 2 * b) + "' fill='url(#l)'/>" +
-          "<rect x='" + (w - b) + "' y='" + b + "' width='" + b + "' height='" + (h - 2 * b) + "' fill='url(#r)'/>" +
-          "</svg>";
-        feImage.setAttribute('width', w);
-        feImage.setAttribute('height', h);
-        feImage.setAttribute('href', 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg));
-      }
-
-      if (isChromium && 'ResizeObserver' in window) {
-        glass.classList.add('refract');
-        buildMap();
-        new ResizeObserver(buildMap).observe(glass);
-      }
-
-      /* 2) Ánh sáng phản chiếu bám theo con trỏ + nghiêng nhẹ tấm kính */
-      function setLight(x, y, rect) {
-        var px = ((x - rect.left) / rect.width) * 100;
-        var py = ((y - rect.top) / rect.height) * 100;
-        root.style.setProperty('--mx', px.toFixed(1) + '%');
-        root.style.setProperty('--my', py.toFixed(1) + '%');
-        return { nx: px / 50 - 1, ny: py / 50 - 1 };
-      }
-
-      glass.addEventListener('pointermove', function (e) {
-        pointerActive = true;
-        var r = glass.getBoundingClientRect();
-        var p = setLight(e.clientX, e.clientY, r);
-        if (!reduce && e.pointerType === 'mouse') {
-          root.style.setProperty('--tilt-y', (p.nx * 3).toFixed(2) + 'deg');
-          root.style.setProperty('--tilt-x', (-p.ny * 2.5).toFixed(2) + 'deg');
-        }
-        quill.style.setProperty('--px', (p.nx * 4).toFixed(1));
-        quill.style.setProperty('--py', (p.ny * 4).toFixed(1));
-      });
-
-      glass.addEventListener('pointerleave', function () {
-        pointerActive = false;
-        root.style.setProperty('--tilt-x', '0deg');
-        root.style.setProperty('--tilt-y', '0deg');
-        quill.style.setProperty('--px', 0);
-        quill.style.setProperty('--py', 0);
-      });
-
-      /* 3) Khi không có con trỏ, nguồn sáng tự trôi chậm */
-      if (!reduce) {
-        var t = 0;
-        (function loop() {
-          if (!pointerActive) {
-            t += 0.006;
-            root.style.setProperty('--mx', (50 + Math.cos(t) * 38).toFixed(1) + '%');
-            root.style.setProperty('--my', (28 + Math.sin(t * 1.3) * 18).toFixed(1) + '%');
-          }
-          requestAnimationFrame(loop);
-        })();
-      }
-    })();
-  </script>
-</div>
+Để lại dòng này khi đang tìm cách làm cho phần tóm tắt có thể xuống dòng được
 
 
 </div>
@@ -1027,10 +134,10 @@ Biết
 class="post-item-content"
 >
 
+Cái gì mà mình mới biết thì người ta đã biết từ rất lâu rồi. Vì vậy mà khi mới bắt đầu học một điều gì đó mới. Mình phải tự học cho đến một mức độ có thể đọc hiểu những gì người khác đã chia sẻ thì mới gọi là biết.
+Vì đa phần các file config được gửi lên đã trải qua một quá trình học tập rất nhiều trong bóng tối rồi mới được chia sẻ. Nó không chỉ là các file config những thông tin cơ bản trong manuals. Nó chứa các liên kết đến nhiều kiến thức khác.
 
-<p>Cái gì mà mình mới biết thì người ta đã biết từ rất lâu rồi. Vì vậy mà khi mới bắt đầu học một điều gì đó mới. Mình phải tự học cho đến một mức độ có thể đọc hiểu những gì người khác đã chia sẻ thì mới gọi là biết.</p>
-<p>Vì đa phần các file config được gửi lên đã trải qua một quá trình học tập rất nhiều trong bóng tối rồi mới được chia sẻ. Nó không chỉ là các file config những thông tin cơ bản trong manuals. Nó chứa các liên kết đến nhiều kiến thức khác.</p>
-<p>Không hẳn một người biết nhiều là một người giỏi nhiều trong kiến thức. Không phải biết nhiều mà là hiểu sâu.</p>
+Để lại dòng này khi đang tìm cách làm cho phần tóm tắt có thể xuống dòng được
 
 
 </div>
@@ -1055,11 +162,9 @@ Vitridungdan
 class="post-item-content"
 >
 
+Như vậy là trong lúc người ta viết được ra cả một hệ thống về liquid glass css của Apple, và cái blog đó chỉ có duy nhất hai bài viết trong 10 năm. Thì mình ngồi đây và suy nghĩ tại sao mình nên viết tiếp bài gì đó cho blog của mình có thêm nhiều bài viết hơn. Hay chỉ đơn giản là giải tỏa mọi căng thẳng đang dồn nén trong đầu óc hiện tại.
 
-<p>Như vậy là trong lúc người ta viết được ra cả một hệ thống về liquid glass css của Apple, và cái blog đó chỉ có duy nhất hai bài viết trong 10 năm. Thì mình ngồi đây và suy nghĩ tại sao mình nên viết tiếp bài gì đó cho blog của mình có thêm nhiều bài viết hơn. Hay chỉ đơn giản là giải tỏa mọi căng thẳng đang dồn nén trong đầu óc hiện tại.</p>
-<h4 id="buổi-chiều-tối-của-hôm-sau-đó">Buổi chiều tối của hôm sau đó</h4>
-<p>Mình nhận ra là ngoài viết trên Zed ra mình chẳng có IDE nào để viết mà mình nghĩ tới cả. Cũng giống như vậy, cũng cũng chẳng còn thế giới nào có thể đắm chìm vào buổi chiều nay hơn là những gì mình viết trên blog của mình cả.</p>
-<p>Đọc ở đâu đó là. Cuối ngày, bạn là tập hợp tất cả những thói quen trong một ngày của bạn, và những người mà bạn nghĩ tới nhiều nhất. Và mình nghĩ tới những người thật gần, cũng như những người thật xaaa.</p>
+Để lại dòng này khi đang tìm cách làm cho phần tóm tắt có thể xuống dòng được
 
 
 </div>
@@ -1084,12 +189,10 @@ Khonggianrieng
 class="post-item-content"
 >
 
+Mình phải tự trả lời với chính mình về mọi mong muốn và mọi câu hỏi. Câu hỏi đầu tiên là, mình liệu có thể ở yên một mình sau ngày làm việc và chọn một việc gì đó đơn giản để làm hay không. Ghi ra những ghi nhớ, cho đến khi nhớ quy về một mối.
+Không được đam mê, đam mê là ham muốn đạt được một cái gì đó. Thật ra đó chỉ là một danh xưng. Một cái tên để mô tả cái không thể mô tả.
 
-<p>Mình phải tự trả lời với chính mình về mọi mong muốn và mọi câu hỏi. Câu hỏi đầu tiên là, mình liệu có thể ở yên một mình sau ngày làm việc và chọn một việc gì đó đơn giản để làm hay không. Ghi ra những ghi nhớ, cho đến khi nhớ quy về một mối.</p>
-<p>Không được đam mê, đam mê là ham muốn đạt được một cái gì đó. Thật ra đó chỉ là một danh xưng. Một cái tên để mô tả cái không thể mô tả.</p>
-<p>Mình sẽ cố gắng viết câu thật ngắn. Nhưng nội dung nhiều. Một câu thường có 2 vế. Chủ ngữ và vị ngữ. Một câu nên mô tả được &ldquo;vị&rdquo; của nó.</p>
-<p>Hãy giữ vững kỷ luật và làm việc thật tốt. Tất cả những mong muốn còn lại là phần việc của thể xác. Đam mê bắt nguồn từ thế giới vật chất.</p>
-<p>Chắc nhiêu đây là được.</p>
+Để lại dòng này khi đang tìm cách làm cho phần tóm tắt có thể xuống dòng được
 
 
 </div>
@@ -1114,25 +217,10 @@ Yes, but
 class="post-item-content"
 >
 
+ &ldquo;Do you believe in God?&rdquo; &ldquo;I believe in Jesus!&rdquo; &ldquo;Vậy là hôm nay vừa hay em mặc áo sơ mi luôn hah!&rdquo; &ldquo;Dạ tại sáng em hết áo thun mặc&rdquo; Câu chữ nào đứng trước từ &ldquo;nhưng&rdquo; đều trở thành trạng thái tiêu cực. Từ &ldquo;nhưng&rdquo; dùng để phủ nhận vế trước đó theo hướng vế đó không đáng nhắc tới.
+Liệu bạn có phải là một người xấu tính không, có bao nhiêu tính cách trong một bài viết phân tích cho thấy bạn là một người khá xấu tính.
 
-<blockquote>
-<ul>
-<li>&ldquo;Do you believe in God?&rdquo;</li>
-<li>&ldquo;I believe in Jesus!&rdquo;</li>
-</ul>
-</blockquote>
-<hr>
-<blockquote>
-<ul>
-<li>&ldquo;Vậy là hôm nay vừa hay em mặc áo sơ mi luôn hah!&rdquo;</li>
-<li>&ldquo;Dạ tại sáng em hết áo thun mặc&rdquo;</li>
-</ul>
-</blockquote>
-<hr>
-<p>Câu chữ nào đứng trước từ &ldquo;<strong>nhưng</strong>&rdquo; đều trở thành trạng thái tiêu cực. Từ &ldquo;<strong>nhưng</strong>&rdquo; dùng để phủ nhận vế trước đó theo hướng vế đó không đáng nhắc tới.</p>
-<p>Liệu bạn có phải là một người xấu tính không, có bao nhiêu tính cách trong một bài viết phân tích cho thấy bạn là một người khá xấu tính.</p>
-<p>Một tập hợp rỗng chứa tiêu đề rằng chứa các dấu chỉ đạo đức và lối sống dù được khai báo là lớn đến đâu thì nó vẫn chỉ là một tập hợp rỗng. Còn một thông điệp mặc dù phải được cải tiến nhiều lần từ thô sơ ở bất kỳ mức độ nào thì thông điệp vẫn tự nó mang theo thông điệp. Thông điệp chỉ là sự cải tiến từ một nền tảng cho phù hợp với văn hóa và thời đại.</p>
-<p>Một câu từ mà bạn đọc lướt qua và cảm giác dường như có một từ trong đó không có. Thì đó là vì ban đầu nó không có, nhưng nó được thêm vào bằng nhận định logic rằng thêm chữ đó vào thì dễ hiểu hơn. Ví dụ như từ &ldquo;<strong>chứa</strong> các dấu chỉ&rdquo; ở trên.</p>
+Để lại dòng này khi đang tìm cách làm cho phần tóm tắt có thể xuống dòng được
 
 
 </div>
@@ -1157,20 +245,10 @@ Viettrenzed
 class="post-item-content"
 >
 
+Vậy thì thử viết trên Zed trước khi nghĩ rằng có một điều gì đó hợp lý hơn để viết bằng. Dù sao thì những thứ đơn giản tiện dụng vẫn giúp tâm thần tập trung hơn vào những điều cần thiết chứ không phải những ham mê nhỏ nhặt xung quanh. thứ mà một con người hoàn toàn cần phải có là sự tĩnh lặng.
+Có đoạn này hay.
 
-<p>Vậy thì thử viết trên Zed trước khi nghĩ rằng có một điều gì đó hợp lý hơn để viết bằng. Dù sao thì những thứ đơn giản tiện dụng vẫn giúp tâm thần tập trung hơn vào những điều cần thiết chứ không phải những ham mê nhỏ nhặt xung quanh. thứ mà một con người hoàn toàn cần phải có là sự tĩnh lặng.</p>
-<p>Có đoạn này hay.</p>
-<blockquote>
-<p>&ldquo;Sự giàu có, khôn ngoan và thông suốt của Thiên Chúa sâu thẳm dường nào ! Quyết định của Người, ai dò cho thấu ! Đường lối của Người, ai theo dõi được ! Thật vậy, ai đã biết tư tưởng của Chúa ? Ai đã là cố vấn cho Người ? Ai đã cho Người trước, để Người phải trả lại sau ? Vì muôn vật đều do Người mà có, nhờ Người mà tồn tại và quy hướng về Người. Xin tôn vinh Thiên Chúa đến muôn đời ! Amen&rdquo;</p>
-<ul>
-<li>Rm 11, 33 - 36.</li>
-</ul>
-</blockquote>
-<p>Có thể về sau, cách thức viết trên máy tinh sẽ như thế này.</p>
-<p>Có những ngày luôn cảm thấy sẽ là một ngày đầy thương đau và mất mát. Vậy mà có những ngày thì không!</p>
-<p>Đừng trả thù người khác, hãy xem kẻ thù như chính mình vậy. Để việc trả thù lại cho Thiên Chúa. Hãy yêu thương và cầu nguyện cho kẻ thù như chính anh em vậy.</p>
-<p>Có nợ ai bất kỳ điều gì, thì phải trả.</p>
-<p>Hãy luôn tôn trọng chính quyền, vì chính quyền nào cũng được thiết lập bởi Thiên Chúa.</p>
+Để lại dòng này khi đang tìm cách làm cho phần tóm tắt có thể xuống dòng được
 
 
 </div>
@@ -1195,12 +273,10 @@ Thanvan
 class="post-item-content"
 >
 
+Lại là một ngày trống rỗng (sẽ) vì không giữ được độ tinh khiết bên trong mình. Không giữ nguyên được để có thể chuyển hóa nó. Đẩy đi hoặc dùng những yếu tố bên ngoài giảm thiểu nó là một sự thụt lùi nghiêm túc của tâm trí.
+Về mặt an yên một chút thì mong đừng đặt mình vào những bối cảnh mà ở đó mình phải là một thực thể gì đó hoàn hảo hết mức có thể, mặc dù là rơi xuống là một cảm giác hết mức đau đớn tột cùng. Nhưng điều đó không có nghĩa là nên cảm thấy mình tệ hại và tội lỗi khi để mình rơi xuống. Hãy luôn giữ mình ở giữa.
 
-<p>Lại là một ngày trống rỗng (sẽ) vì không giữ được độ tinh khiết bên trong mình. Không giữ nguyên được để có thể chuyển hóa nó. Đẩy đi hoặc dùng những yếu tố bên ngoài giảm thiểu nó là một sự thụt lùi nghiêm túc của tâm trí.</p>
-<p>Về mặt an yên một chút thì mong đừng đặt mình vào những bối cảnh mà ở đó mình phải là một thực thể gì đó hoàn hảo hết mức có thể, mặc dù là rơi xuống là một cảm giác hết mức đau đớn tột cùng. Nhưng điều đó không có nghĩa là nên cảm thấy mình tệ hại và tội lỗi khi để mình rơi xuống. Hãy luôn giữ mình ở giữa.</p>
-<p>Nhưng nếu các cấu trúc mà mình đang cố gắng nắm giữ vụn vỡ thì sao? Có một lời khuyên trấn an tinh thần là nếu điều gì thật, nó sẽ không dễ bị phá vỡ như vậy, Còn nếu điều gì dễ bị vụn vỡ chỉ sau một lần vấp chân, thì điều đó chưa bao giờ hoàn toàn là có thật.</p>
-<p>Vậy, nếu như đã nhiều lần vấp chân và những điều nhỏ bé đó cứ cộng dồn tiếp nối với nhau thì sao?</p>
-<p>Vả lại, có lẽ đó cũng chỉ là một lời để tự trấn an bản thân thôi.</p>
+Để lại dòng này khi đang tìm cách làm cho phần tóm tắt có thể xuống dòng được
 
 
 </div>
@@ -1225,8 +301,9 @@ Hayla
 class="post-item-content"
 >
 
+Một trang thực thể cho tất cả mọi thứ
 
-<p>Một trang thực thể cho tất cả mọi thứ</p>
+Để lại dòng này khi đang tìm cách làm cho phần tóm tắt có thể xuống dòng được
 
 
 </div>
@@ -1251,22 +328,10 @@ Tập viết
 class="post-item-content"
 >
 
+Hôm nay nình thức hơi trễ rồi. Thật sự mà nói thì mình mong là thức như vậy thì vừa đủ để suy nghĩ và cũng để cho sức khỏe được nghỉ ngơi và hồi phục. Dù sao thì cũng kéo mình xuống một phần nào đó. Và làm mình xa rời với thực tại.
+Chỉnh chu Cần có một (hoặc các) bài viết chỉnh chu hơn và có nhiều thứ để nói hơn, vậy thì thay vì làm nhạc, thứ mà đã do mình không trụ vững nổi với lối sống clean.
 
-<p>Hôm nay nình thức hơi trễ rồi. Thật sự mà nói thì mình mong là thức như vậy thì vừa đủ để suy nghĩ và cũng để cho sức khỏe được nghỉ ngơi và hồi phục. Dù sao thì cũng kéo mình xuống một phần nào đó. Và làm mình xa rời với thực tại.</p>
-<h3 id="chỉnh-chu">Chỉnh chu</h3>
-<p>Cần có một (<em>hoặc các</em>) bài viết chỉnh chu hơn và có nhiều thứ để nói hơn, vậy thì thay vì làm nhạc, thứ mà đã do mình không trụ vững nổi với lối sống clean.</p>
-<p>Mục tiêu hiện tại tiếp theo là làm cho tâm trí trở lại trạng thái có định hướng qua việc clean toàn bộ mọi thứ tật xấu mà mình cần phải bỏ.</p>
-<p>Để không cần phải thậm chí lười suy nghĩ và tham lam thức. Rồi để cho Tâm trang được trở lại bình thường</p>
-<hr>
-<p>Điều gì sẽ khiến mình có thể làm mỗi buổi tối sau khi đi làm về.</p>
-<p>Làm nhạc? mình không muốn năng lượng không tốt truyền vào những lời lẽ mình viết.</p>
-<p>Viết gì đó? Không phải lúc nào mình cũng viết được, và không phải lúc nào cũng nhất thiết phải viết buổi chiều và tối.</p>
-<p>Code? Mình không giỏi vậy, và mình cũng không muốn code quá nhiều trừ khi muốn làm một cái gì đó, rồi lại không code nữa.</p>
-<p>Vẽ? Không biết bao lâu rồi mình không vẽ. Những lời khen chứa đầy ghen tức của đủ loại người làm mình không có lý do gì để vẽ. Vậy hóa ra vẽ chỉ để chiều lòng thiên hạ?!</p>
-<p>Xem phim, đi dạo, hay đơn giản là ngồi thẩn thờ một mình để trầm tư về đủ thứ loại chuyện mà mình nghĩ sẽ khiến tâm trí và linh hồn này đau đớn tột cùng về mọi thứ mà nó có thể nghĩ tới.</p>
-<p>Dạo gần đây mình hay hát để tạo không gian yên tĩnh riêng. Thật cảm thấy may mắn vì có được cái loa có thể hát karaoke như thế này. Nhưng mình có thể đầu tư gì vào việc cứ chiều tối nào cũng điên khùng hát một mình như vậy? Có thể thế gian còn có thứ gì đó có thể dùng cách này để xây dựng nên.</p>
-<p>Lúc trước mình có hay viết những gì mình nghĩ mỗi ngày, nhưng rồi mình lại không còn đủ sức để viết nữa. Vì mình đã nói cho quá nhiều người nghe đến mức cứ mỗi lần viết một cái gì đó là mình lại cảm thấy hết sức mệt mỏi.</p>
-<p>Mệt mỏi.</p>
+Để lại dòng này khi đang tìm cách làm cho phần tóm tắt có thể xuống dòng được
 
 
 </div>
@@ -1291,11 +356,12 @@ Có khi
 class="post-item-content"
 >
 
+Codium là một cỗ máy so với terminal, nhưng thiết lập SWAY ban đầu lại chưa đủ cho phép gõ tiếng Việt được. Trình soạn thảo văn bản có thể đáp ứng cho tiêu chí đó, là Emacs.
+Nói cách điệu văn chương thôi.
+Cửa sổ mở ra hay đóng lại lại hoàn toàn thuộc về hai trạng thái khác nhau. Vì nó là hai không gian riêng biệt.
+Để mình có thể luôn tự đọc lại của chính mình được đó là mình luôn nghiêm túc ngay từ lúc đầu.
 
-<p>Codium là một cỗ máy so với terminal, nhưng thiết lập SWAY ban đầu lại chưa đủ cho phép gõ tiếng Việt được. Trình soạn thảo văn bản có thể đáp ứng cho tiêu chí đó, là Emacs.</p>
-<p>Nói cách điệu văn chương thôi.</p>
-<p>Cửa sổ mở ra hay đóng lại lại hoàn toàn thuộc về hai trạng thái khác nhau. Vì nó là hai không gian riêng biệt.</p>
-<p>Để mình có thể luôn tự đọc lại của chính mình được đó là mình luôn nghiêm túc ngay từ lúc đầu.</p>
+Để lại dòng này khi đang tìm cách làm cho phần tóm tắt có thể xuống dòng được
 
 
 </div>
@@ -1320,108 +386,10 @@ Amthanh
 class="post-item-content"
 >
 
+Khong gian Mot mang anh sang mau bang bac. Mot cam giac mong lung va nhung suy nghi vo vong, mien man. Mong rang minh da chua tung di qua bat cu mot ai ca.
+West Liệu hướng có gợi được một chút nào đó âm thanh trong tâm thức hay không. Có một suy nghĩ rằng là nếu cơ thể mỏi mệt thì là lúc cơ thể cảm giác được nhiều giai điệu nhất. Hay đó chỉ là ảo tưởng như việc ảo tưởng rằng: một kẻ càng sống tốt và đức hạnh càng sở hữu một sức khỏe yếu ớt.
 
-<h3 id="khong-gian">Khong gian</h3>
-<p>Mot mang anh sang mau bang bac. Mot cam giac mong lung va nhung suy nghi vo vong, mien man.
-Mong rang minh da chua tung di qua bat cu mot ai ca.</p>
-<h3 id="west">West</h3>
-<p>Liệu hướng có gợi được một chút nào đó âm thanh trong tâm thức hay không. Có một suy nghĩ rằng là nếu cơ thể mỏi mệt thì là lúc cơ thể cảm giác được nhiều giai điệu nhất. Hay đó chỉ là ảo tưởng như việc ảo tưởng rằng: một kẻ càng sống tốt và đức hạnh càng sở hữu một sức khỏe yếu ớt.</p>
-<blockquote>
-<p>Không có ai sống kỷ luật, đức tính tốt và thành thật lại sở hữu một cơ thể và ý chí không khỏe mạnh cả.</p>
-</blockquote>
-<p>Câu hỏi của mình là, liệu cơ thể không tập trung vào sinh dưỡng sức khỏe vật chất thì có dồn năng lượng đó vào tinh thần hay không? Hay có cần một cách chuyển hóa nào đó hay không?
-Mình phải là người chịu trách nhiệm gắn bó với những thứ mà mình đã khởi đầu.</p>
-<blockquote>
-<p>Mình phải thắp nến, chạy nến và thu thập đủ 2000 nến như mình đã nói. Dù là những người mà mình đã nói đó có thể  không gặp (hoặc biết).</p>
-</blockquote>
-<p>Cuộc gặp mặt là một cuộc kết nối, không cần thiết phải là cuộc gặp mặt như thông lệ. Trái đất đang có rất nhiều người, để mà gặp được những người mình muốn gặp ở những nơi nào đó thật xa sẽ cần phải có rất nhiều biến chuyển mà cuộc sống sắp xếp. Và liệu mình có thể giữ vững được tinh thần vô ngã khi tâm thức chưa đủ mạnh mà đi gặp người ta hay không (như Kao)?</p>
-<p>Hãy cứ để mọi thứ đẹp nhất là những thứ hiện đang có trước mắt, là cái cần được xây dựng chứ không phải những miên man tư tưởng ở xa xôi đâu đó trong tương lai.</p>
-<p>Lâu rồi không thấy ai dùng từ vô minh nữa, chắc người ta đã hết vô minh rồi.</p>
-<hr>
-<p>Âm thanh chỉ phản ánh trạng thái ý thức và tâm thức, âm thanh không phải là lửa, chữ viết mới là lửa. Giai điệu có tính kết nối, từ trạng thái sâu thẳm nhất đến trạng thái hùng hồn nhất. Âm thanh phát ra từ linh hồn và phản chiếu thực tại, nên âm thanh có tính chất sâu lắng. Câu từ thì mô phỏng Ý thức và những mong muốn, nên câu từ phát ra lửa.</p>
-<p>Nhưng người ta lầm tưởng ngược lại, những thứ phát ra từ miệng lưỡi không phải là lửa, đó là độc. Vì &ldquo;những thứ cho vào miệng thì không độc, độc là những thứ từ miệng phát ra&rdquo;. Tính sát thương từ miệng lưỡi không xây dựng, mà nó phá hủy.</p>
-
-
-</div>
-
-
-
-<h2
-class="post-item-title"
->
-
-<a
-href="/posts/post-3/"
->
-
-Post 3
-
-</a>
-
-</h2>
-
-<div
-class="post-item-content"
->
-
-
-<p>Occaecat aliqua consequat laborum ut ex aute aliqua culpa quis irure esse magna dolore quis. Proident fugiat labore eu laboris officia Lorem enim. Ipsum occaecat cillum ut tempor id sint aliqua incididunt nisi incididunt reprehenderit. Voluptate ad minim sint est aute aliquip esse occaecat tempor officia qui sunt. Aute ex ipsum id ut in est velit est laborum incididunt. Aliqua qui id do esse sunt eiusmod id deserunt eu nostrud aute sit ipsum. Deserunt esse cillum Lorem non magna adipisicing mollit amet consequat.</p>
-<p><img src="bryce-canyon.jpg" alt="Bryce Canyon National Park"></p>
-<p>Sit excepteur do velit veniam mollit in nostrud laboris incididunt ea. Amet eu cillum ut reprehenderit culpa aliquip labore laborum amet sit sit duis. Laborum id proident nostrud dolore laborum reprehenderit quis mollit nulla amet veniam officia id id. Aliquip in deserunt qui magna duis qui pariatur officia sunt deserunt.</p>
-
-
-</div>
-
-
-
-<h2
-class="post-item-title"
->
-
-<a
-href="/posts/post-2/"
->
-
-Post 2
-
-</a>
-
-</h2>
-
-<div
-class="post-item-content"
->
-
-
-<p>Anim eiusmod irure incididunt sint cupidatat. Incididunt irure irure irure nisi ipsum do ut quis fugiat consectetur proident cupidatat incididunt cillum. Dolore voluptate occaecat qui mollit laborum ullamco et. Ipsum laboris officia anim laboris culpa eiusmod ex magna ex cupidatat anim ipsum aute. Mollit aliquip occaecat qui sunt velit ut cupidatat reprehenderit enim sunt laborum. Velit veniam in officia nulla adipisicing ut duis officia.</p>
-<p>Exercitation voluptate irure in irure tempor mollit Lorem nostrud ad officia. Velit id fugiat occaecat do tempor. Sit officia Lorem aliquip eu deserunt consectetur. Aute proident deserunt in nulla aliquip dolore ipsum Lorem ut cupidatat consectetur sit sint laborum. Esse cupidatat sit sint sunt tempor exercitation deserunt. Labore dolor duis laborum est do nisi ut veniam dolor et nostrud nostrud.</p>
-
-
-</div>
-
-
-
-<h2
-class="post-item-title"
->
-
-<a
-href="/posts/post-1/"
->
-
-Post 1
-
-</a>
-
-</h2>
-
-<div
-class="post-item-content"
->
-
-
-<p>Tempor proident minim aliquip reprehenderit dolor et ad anim Lorem duis sint eiusmod. Labore ut ea duis dolor. Incididunt consectetur proident qui occaecat incididunt do nisi Lorem. Tempor do laborum elit laboris excepteur eiusmod do. Eiusmod nisi excepteur ut amet pariatur adipisicing Lorem.</p>
-<p>Occaecat nulla excepteur dolore excepteur duis eiusmod ullamco officia anim in voluptate ea occaecat officia. Cillum sint esse velit ea officia minim fugiat. Elit ea esse id aliquip pariatur cupidatat id duis minim incididunt ea ea. Anim ut duis sunt nisi. Culpa cillum sit voluptate voluptate eiusmod dolor. Enim nisi Lorem ipsum irure est excepteur voluptate eu in enim nisi. Nostrud ipsum Lorem anim sint labore consequat do.</p>
+Để lại dòng này khi đang tìm cách làm cho phần tóm tắt có thể xuống dòng được
 
 
 </div>

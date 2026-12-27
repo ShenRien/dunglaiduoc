@@ -17,26 +17,27 @@ draft = true
     * { box-sizing: border-box; }
 
     .body-lens-glass {
-      margin: 0;
-      min-height: 22rem;
-      width: 100%;
-      display: grid;
-      place-items: center;
-      padding: 12px 22px;
-      overflow-x: hidden;
-      color: #fff;
-      font-family: Inter, "Segoe UI", Arial, sans-serif;
-      background:
-        radial-gradient(ellipse at 10% 10%,
-                        rgba(160, 100, 255, .50),
+        border-radius: .5rem;
+        margin: 0;
+        min-height: 22rem;
+        width: 100%;
+        display: grid;
+        place-items: center;
+        padding: 12px 22px;
+        overflow-x: hidden;
+        color: #fff;
+        font-family: Inter, "Segoe UI", Arial, sans-serif;
+        background:
+            radial-gradient(ellipse at 10% 10%,
+                        rgba(160, 100, 255, .02),
                         transparent 36%),
-        radial-gradient(ellipse at 90% 80%,
-                        rgba(255, 90, 200, .32),
-                        transparent 38%),
-        linear-gradient(135deg,
-                        #130a2b 0%,
-                        #2b1a55 50%,
-                        #150c2e 100%);
+            radial-gradient(ellipse at 90% 80%,
+                        rgba(255, 90, 200, .1),
+                        transparent 12%),
+            linear-gradient(135deg,
+                        #130a2bf0 0%,
+                        #2b1a5590 50%,
+                        #150c2e80 100%);
     }
 
     /* ---------- Phông nền:
@@ -451,7 +452,7 @@ draft = true
     .brand h1 {
       margin: 0;
       color: var(--ink);
-      font-size: clamp(24px, 531vw, 42px);
+      font-size: clamp(24px, 5.31vw, 42px);
       line-height: 1.08;
       letter-spacing: -2.2px;
       font-weight: 800;
@@ -621,137 +622,122 @@ draft = true
 
 <div class="body-lens-glass">
   <!-- Bản đồ khúc xạ: JS sẽ tạo ảnh displacement khớp kích thước glass-header -->
-  <svg
-      width="0"
-      height="0"
-      style="position:absolute"
-      aria-hidden="true"
-  >
-    <filter
-        id="lens-refraction" x="0" y="0"
-        width="100%" height="100%"
-        color-interpolation-filters="sRGB"
+    <svg
+        width="0"
+        height="0"
+        style="position:absolute"
+        aria-hidden="true"
     >
-      <feImage
-          id="lens-map"
-          x="0" y="0"
-          width="1120" height="230"
-          preserveAspectRatio="none"
-          result="map"
-      />
-      <feDisplacementMap
-          in="SourceGraphic"
-          in2="map"
-          scale="46"
-          xChannelSelector="R" yChannelSelector="G"
-      />
-    </filter>
-  </svg>
-
-  <div class="backdrop" aria-hidden="true">
-    <div class="grid"></div>
-    <div class="ring r1"></div>
-    <div class="ring r2"></div>
-    <div class="orb o1"></div>
-    <div class="orb o2"></div>
-    <div class="orb o3"></div>
-    <div class="orb o4"></div>
-  </div>
-
-  <div class="scene">
-    <div class="glass-header" id="glass">
-
-      <div class="sweep" aria-hidden="true">
-      </div>
-      <div class="caustic-in" aria-hidden="true">
-      </div>
-      <div class="floor-caustic" aria-hidden="true">
-      </div>
-
-      <div class="art" aria-hidden="true">
-        <div class="lens">
-          <div class="quill" id="quill">
-            <img
-                src="/favicon.ico"
-                alt="home"
-                width="110px"
+        <filter
+            id="lens-refraction" x="0" y="0"
+            width="100%" height="100%"
+            color-interpolation-filters="sRGB"
+        >
+            <feImage
+                id="lens-map"
+                x="0" y="0"
+                width="1120" height="230"
+                preserveAspectRatio="none"
+                result="map"
             />
-            <!--
-            <svg viewBox="0 0 140 140" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M28 111C47 89 62 58 112 15C111 48 96 91 45 119C37 123 27 119 28 111Z" fill="#F7E4C6" stroke="#FFF4DF" stroke-width="2"/>
-              <path d="M36 111C59 84 78 58 109 20" stroke="#B58A57" stroke-width="2.5" stroke-linecap="round"/>
-              <path d="M53 91L43 73M66 77L57 56M80 62L74 42M94 46L91 31M51 93L72 91M66 77L89 75M80 62L101 59" stroke="#C9A477" stroke-width="1.7" stroke-linecap="round"/>
-              <path d="M26 112L18 124" stroke="#F7E4C6" stroke-width="3" stroke-linecap="round"/>
-              <path d="M16 124C17 115 29 109 37 114C40 120 31 130 22 130C18 130 15 128 16 124Z" fill="#E8B86D" stroke="#FFF0D3" stroke-width="1.5"/>
-              <path d="M20 124L34 118" stroke="#8B5C35" stroke-width="1.5"/>
-              <circle cx="113" cy="17" r="3" fill="#FFD58A"/>
-              <path d="M20 38L23 47L32 50L23 53L20 62L17 53L8 50L17 47L20 38Z" fill="#FFD58A"/>
-            </svg>
-            -->
-          </div>
-        </div>
-      </div>
+            <feDisplacementMap
+                in="SourceGraphic"
+                in2="map"
+                scale="46"
+                xChannelSelector="R" yChannelSelector="G"
+            />
+        </filter>
+    </svg>
 
-      <div>
-      <div class="brand">
-        <h1>Đứng lại được</h1>
-        <p>Một góc nhỏ lưu lại những điều hay</p>
-      </div>
-
-      <nav class="glass-nav" aria-label="Điều hướng chính">
-        <a href="#home">
-            <svg
-              viewBox="0 0 24 24"
-              fill="currentColor"
-              aria-hidden="true">
-                  <path
-                      d="m3 10 9-7 9 7v10a1
-                      1 0 0 1-1 1h-5v-7H9v7H4a1
-                      1 0 0 1-1-1V10Z"
-                  />
-            </svg>
-          Home
-        </a>
-        <a href="#posts">
-            <svg
-              viewBox="0 0 24 24"
-              fill="currentColor"
-              aria-hidden="true">
-                  <path d="M6 2h9l5 5v15H6a2 2 0
-                      0 1-2-2V4a2 2 0 0 1 2-2Zm8
-                      1.5V8h4.5M8 12h8M8 16h8"/>
-            </svg>
-          Posts
-        </a>
-        <a href="#tags">
-            <svg
-              viewBox="0 0 24 24"
-              fill="currentColor"
-              aria-hidden="true">
-                  <path d="M20.6 13.4 13.4 20.6a2 2
-                      0 0 1-2.8 0L2 12V3h9l9.6 7.6a2
-                      2 0 0 1 0 2.8ZM7 8.5A1.5 1.5 0
-                     1 0 7 5.5a1.5 1.5 0 0 0 0 3Z"/>
-            </svg>
-          Tags
-        </a>
-      </nav>
-</div>
+    <div class="backdrop" aria-hidden="true">
+        <div class="grid"></div>
+        <div class="ring r1"></div>
+        <div class="ring r2"></div>
+        <div class="orb o1"></div>
+        <div class="orb o2"></div>
+        <div class="orb o3"></div>
+        <div class="orb o4"></div>
     </div>
-    <p class="caption">GLASSMORPHISM · LENS CONCEPT</p>
-  </div>
+
+    <div class="scene">
+        <div class="glass-header" id="glass">
+
+            <div class="sweep" aria-hidden="true">
+            </div>
+            <div class="caustic-in" aria-hidden="true">
+            </div>
+            <div class="floor-caustic" aria-hidden="true">
+            </div>
+
+            <div class="art" aria-hidden="true">
+                <div class="lens">
+                    <div class="quill" id="quill">
+                        <img
+                        src="/favicon.ico"
+                        alt="home"
+                        width="110px"
+                        />
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                <div class="brand">
+                    <h1>Đứng lại được</h1>
+                    <p>Một góc nhỏ lưu lại những điều hay</p>
+                </div>
+
+                <nav class="glass-nav" aria-label="Điều hướng chính">
+                    <a href="/">
+                        <svg
+                        viewBox="0 0 24 24"
+                        fill="currentColor"
+                        aria-hidden="true">
+                              <path
+                                  d="m3 10 9-7 9 7v10a1
+                                  1 0 0 1-1 1h-5v-7H9v7H4a1
+                                  1 0 0 1-1-1V10Z"
+                              />
+                        </svg>
+                        Home
+                    </a>
+                    <a href="/posts">
+                        <svg
+                        viewBox="0 0 24 24"
+                        fill="currentColor"
+                        aria-hidden="true">
+                            <path d="M6 2h9l5 5v15H6a2 2 0
+                                    0 1-2-2V4a2 2 0 0 1 2-2Zm8
+                                    1.5V8h4.5M8 12h8M8 16h8"
+                            />
+                        </svg>
+                        Posts
+                    </a>
+                    <a href="/tags">
+                        <svg
+                        viewBox="0 0 24 24"
+                        fill="currentColor"
+                        aria-hidden="true">
+                            <path d="M20.6 13.4 13.4 20.6a2 2
+                                     0 0 1-2.8 0L2 12V3h9l9.6 7.6a2
+                                     2 0 0 1 0 2.8ZM7 8.5A1.5 1.5 0
+                                     1 0 7 5.5a1.5 1.5 0 0 0 0 3Z"
+                            />
+                        </svg>
+                        Tags
+                    </a>
+                </nav>
+            </div>
+        </div>
+        <p class="caption">Generated with Claude.</p>
+    </div>
 
   <script>
     (function () {
       var glass = document.getElementById('glass');
       var quill = document.getElementById('quill');
       var root = document.documentElement;
-      var reduce = window
-                   .matchMedia
-                      ('
-                      (prefers-reduced-motion: reduce)
-                      ')
-                   .matches;
+      var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       var pointerActive = false;
 
       /* 1) Khúc xạ thật ở rìa kính (Chromium). Trình duyệt khác dùng bản blur dự phòng. */
