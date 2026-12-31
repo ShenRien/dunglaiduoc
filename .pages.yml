@@ -1,0 +1,35 @@
+content:
+  - name: posts
+    label: Posts
+    type: collection
+    path: content/posts
+    filename: "{primary}.md"
+    format: toml-frontmatter
+    fields:
+      - name: title
+        type: string
+      - name: date
+        type: date
+      - name: draft
+        type: boolean
+      - name: body
+        type: rich-text
+  - name: tusixmode
+    label: Tusixmode
+    type: collection
+    path: content/tusixmode
+    filename: "{primary}.md"
+    format: toml-frontmatter
+    fields:
+      - name: title
+        type: string
+      - name: date
+        type: date
+      - name: draft
+        type: boolean
+      - name: body
+        type: rich-text
+  - name: vuu-notes
+    label: VuuNotes
+    type: file
+    path: content/VuuNotes/motngaychunhat.txt
