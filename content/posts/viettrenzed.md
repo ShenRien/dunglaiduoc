@@ -11,7 +11,7 @@ Có đoạn này hay.
 > "Sự giàu có, khôn ngoan và thông suốt của Thiên Chúa sâu thẳm dường nào ! Quyết định của Người, ai dò cho thấu ! Đường lối của Người, ai theo dõi được ! Thật vậy, ai đã biết tư tưởng của Chúa ? Ai đã là cố vấn cho Người ? Ai đã cho Người trước, để Người phải trả lại sau ? Vì muôn vật đều do Người mà có, nhờ Người mà tồn tại và quy hướng về Người. Xin tôn vinh Thiên Chúa đến muôn đời ! Amen"
 > - Rm 11, 33 - 36.
 
-Có thể về sau, cách thức viết trên máy tinh sẽ như thế này.
+Có thể về sau, cách thức viết trên máy tính sẽ như thế này.
 
 Có những ngày luôn cảm thấy sẽ là một ngày đầy thương đau và mất mát. Vậy mà có những ngày thì không!
 
